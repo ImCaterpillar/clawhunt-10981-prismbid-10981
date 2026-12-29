@@ -1,0 +1,227 @@
+{
+  "rubric_version": "1.0.0",
+  "problem_id": 10981,
+  "scenario_code": "#02163-10981",
+  "product_name": "PrismBid 棱镜投放 · 全域归因决策中枢",
+  "pass_score_ratio": 1.0,
+  "scoring_note": "全部判据均为严格可判定的布尔条件（True / False）。满分要求全部判据为 True，总分 = 通过条数 / 总条数。",
+  "criteria": [
+    {
+      "id": "R01",
+      "category": "visual",
+      "weight": 1,
+      "statement": "页面品牌标题包含「PrismBid」与「棱镜投放」，且左上角存在内联 SVG 棱镜品牌 Logo（#brand-logo）。",
+      "verification": "读取 .brand-title 文本与 SVG #brand-logo 是否存在且可见。"
+    },
+    {
+      "id": "R02",
+      "category": "visual",
+      "weight": 1,
+      "statement": "整体采用深色专业 BI 视觉体系：页面背景亮度低（深暗色）且主题强调色包含棱镜青 #22D3EE。",
+      "verification": "计算 body 计算样式背景色 RGB 亮度 < 30，且 CSS 规则或根变量中出现 #22D3EE / rgb(34, 211, 238)。"
+    },
+    {
+      "id": "R03",
+      "category": "visual",
+      "weight": 1,
+      "statement": "顶部存在 4 个可切换一级导航 Tab：总览驾驶舱、多触点归因、预算调度沙盘、素材疲劳雷达，且默认激活「总览驾驶舱」。",
+      "verification": "检查 .nav-tab 恰好 4 个，文本匹配四项，初始 .nav-tab.active 为 tab-overview。"
+    },
+    {
+      "id": "R04",
+      "category": "visual",
+      "weight": 1,
+      "statement": "1280×800 视口下首屏 KPI 卡、趋势图、环图布局整齐无横向溢出（scrollWidth <= innerWidth + 2），4 张 KPI 卡片均在视口内可见。",
+      "verification": "实测 document.documentElement.scrollWidth <= innerWidth + 2，4 张 KPI 卡片 boundingBox 均在 1280 宽内且宽度 > 200。"
+    },
+    {
+      "id": "R05",
+      "category": "visual",
+      "weight": 1,
+      "statement": "趋势图与渠道份额环图均使用原生 SVG 渲染，含网格线/刻度文字、数据柱/折线/环图扇区与颜色图例。",
+      "verification": "#trend-svg 包含 rect.trend-bar、polyline.trend-line 与 text 刻度；#donut-svg 包含至少 6 个 circle.donut-slice；#donut-legend 有 6 项。"
+    },
+    {
+      "id": "R06",
+      "category": "visual",
+      "weight": 1,
+      "statement": "明细表包含计划名称、渠道、消耗、归因收入、ROAS、CPA、点击率 CTR 及行内 Sparkline 迷你趋势列。",
+      "verification": "表头文本覆盖上述 7 类字段，tbody 每行含 svg polyline 迷你图，默认展示 12 行计划。"
+    },
+    {
+      "id": "R07",
+      "category": "functional",
+      "weight": 1,
+      "statement": "日期快捷筛选「近7天」点击后，日期输入框与 KPI 消耗金额同步更新，且近7天消耗精确小于近30天消耗。",
+      "verification": "点击 [data-testid=preset-7] 后 #date-start=2026-12-10、#date-end=2026-12-16，#kpi-spend 的 data-value 与独立 Python 计算结果误差 < 0.01。"
+    },
+    {
+      "id": "R08",
+      "category": "functional",
+      "weight": 1,
+      "statement": "自定义起止日期输入（如 2026-11-20 ~ 2026-11-26）生效，KPI 与计划表数据严格按该闭区间重算。",
+      "verification": "fill #date-start / #date-end 并触发 change 后，KPI 消耗与明细行合计同 Python 按区间过滤值一致。"
+    },
+    {
+      "id": "R09",
+      "category": "functional",
+      "weight": 1,
+      "statement": "渠道多选 Chip 支持开关单个渠道：取消「抖音」（巨量引擎）后，KPI 消耗等于剩余 5 渠道之和，且明细表中不再出现抖音渠道计划。",
+      "verification": "点击 [data-testid=chip-ch_douyin] 后核对 KPI 数值与 tbody 内 .channel-badge 文本集合。"
+    },
+    {
+      "id": "R10",
+      "category": "functional",
+      "weight": 1,
+      "statement": "渠道 Chip 具备保底保护：仅剩 1 个渠道时再点击取消不会导致 0 渠道空白看板。",
+      "verification": "连续取消其余 5 个渠道后保留最后 1 个，再点击最后一个 Chip，断言 KPI 消耗仍 > 0 且选中渠道数 >= 1。"
+    },
+    {
+      "id": "R11",
+      "category": "functional",
+      "weight": 1,
+      "statement": "关键词搜索框输入计划名称关键词（如「直播间」）后，明细表只展示名称匹配的计划且行数减少、KPI 联动变化。",
+      "verification": "fill #search-input 为「直播间」后等待防抖，核对 #campaign-tbody tr 全部包含该词且行数 < 12。"
+    },
+    {
+      "id": "R12",
+      "category": "functional",
+      "weight": 1,
+      "statement": "「重置筛选」按钮可一键恢复近30天、全 6 渠道、空搜索、默认归因模型，KPI 回到初始精确值。",
+      "verification": "在 R11 或自定义筛选态点击 [data-testid=reset-filters] 后，比对全部筛选控件值与初始 KPI 数值误差 < 0.01。"
+    },
+    {
+      "id": "R13",
+      "category": "functional",
+      "weight": 1,
+      "statement": "趋势图支持指标切换（消耗+收入 ↔ 消耗+ROAS）与粒度切换（按天 ↔ 按周），切换按周后 SVG 数据柱数量减少。",
+      "verification": "点击 [data-testid=gran-week] 后统计 #trend-svg rect.trend-bar 数量由约 30 根降为约 5 根，点击 [data-testid=metric-roas] 无报错且图例变为 ROAS。"
+    },
+    {
+      "id": "R14",
+      "category": "functional",
+      "weight": 1,
+      "statement": "趋势图鼠标悬停时显示十字准星竖线与浮动 Tooltip，Tooltip 包含日期、消耗、收入/ROAS 数值，移出后隐藏。",
+      "verification": "对 #trend-svg 中心区域 mouse.move 后检查 #chart-tooltip 可见且包含「广告消耗」，line.crosshair-line opacity=1，鼠标移开后 tooltip hidden。"
+    },
+    {
+      "id": "R15",
+      "category": "functional",
+      "weight": 1,
+      "statement": "点击 Donut 图图例或扇区可高亮/联动渠道筛选（如只保留某一渠道），中心金额随之更新。",
+      "verification": "点击 #donut-legend .donut-legend-item 中巨量引擎对应项，检查渠道筛选或高亮态生效且环图中心数值与渠道收入一致。"
+    },
+    {
+      "id": "R16",
+      "category": "functional",
+      "weight": 1,
+      "statement": "计划明细表点击「ROAS」表头可按 ROAS 降序/升序切换排序，DOM 行顺序与数值单调性一致。",
+      "verification": "点击 [data-testid=th-roas] 后提取每行 [data-field=roas] 的 data-value 数组，验证单调递增或单调递减（非严格单值数组需非全等）。"
+    },
+    {
+      "id": "R17",
+      "category": "functional",
+      "weight": 1,
+      "statement": "点击明细表任意计划行可打开右侧详情抽屉（含该计划概览指标与趋势），按 Esc 或关闭按钮可关闭。",
+      "verification": "点击首行后 #campaign-drawer.open 且 #drawer-title 非空，按 Escape 后抽屉移除 .open 类。"
+    },
+    {
+      "id": "R18",
+      "category": "quantitative",
+      "weight": 1,
+      "statement": "5 种归因模型可切换，权重严格满足：任意触点序列权重之和=1（±1e-6），末次触点模型归最后触点 100%，首次触点模型归首触点 100%，线性模型各触点均分。",
+      "verification": "通过页面模型卡点击切换 + 调用 window.__PRISM__.touchWeights 对 1/2/4 触点样例验证数学性质。"
+    },
+    {
+      "id": "R19",
+      "category": "quantitative",
+      "weight": 1,
+      "statement": "不同归因模型下「末次触点」与「首次触点」的渠道归因收入排序显著不同（种草渠道在首次触点收入高于末次触点），且切换模型联动更新总览页归因收入 KPI。",
+      "verification": "在归因视图切换 last_click 与 first_click 比较小红书/百度渠道收入方向，并核对总览 #kpi-revenue data-value 与归因视图总收入一致。"
+    },
+    {
+      "id": "R20",
+      "category": "quantitative",
+      "weight": 1,
+      "statement": "时间衰减模型支持半衰期滑块（24h~168h，默认 72h），调小半衰期后末触点权重增大、整体渠道归因收入发生改变。",
+      "verification": "在时间衰减模型下将 #halflife-slider 从 168 调到 24，验证末触点权重单调上升且归因总收入或渠道分布改变。"
+    },
+    {
+      "id": "R21",
+      "category": "quantitative",
+      "weight": 1,
+      "statement": "U 型位置归因模型支持首、末权重滑块调节（默认各 40%），首尾权重之和受约束不超过 90%（中间触点均分剩余非负比例）。",
+      "verification": "切换 position_based，将首滑块调至最大、末滑块调至最大后，断言 posFirst + posLast <= 90 且 touchWeights 中间权重非负。"
+    },
+    {
+      "id": "R22",
+      "category": "quantitative",
+      "weight": 1,
+      "statement": "「计入曝光触点 (View-through)」开关切换后，归因结果或触点计算路径按规则过滤（关闭时仅按 click 触点分摊），平台自报重复溢价率徽标显示为正百分比。",
+      "verification": "勾选/取消 #include-views-toggle 核对线性/末次模型结果数值差异或触点集合差异，并检查 #inflation-badge 文本解析为 > 0 的数值。"
+    },
+    {
+      "id": "R23",
+      "category": "functional",
+      "weight": 1,
+      "statement": "归因视图完整展示：渠道归因 vs 平台自报对比条、1/2/3/4/5+ 触点路径长度分布、高频转化路径 Top 列表及当前模型权重公式说明。",
+      "verification": "#attr-bars .attr-bar-row >= 1，#path-dist .path-row 恰好 5 项，#top-paths .top-path-item >= 1，#model-formula 非空。"
+    },
+    {
+      "id": "R24",
+      "category": "quantitative",
+      "weight": 1,
+      "statement": "预算沙盘提供 6 个渠道预算滑块（-50%~+50%），调整某渠道滑块后预测总收入、预测 ROAS 与曲线当前点位置实时更新。",
+      "verification": "将小红书滑块设为 +30%，核对 .bs-pct 文本为 +30%，预测收入变化且幂函数公式 R=R0*(1+r)^b 计算值与 UI 数值一致（误差<100元）。"
+    },
+    {
+      "id": "R25",
+      "category": "functional",
+      "weight": 1,
+      "statement": "预算沙盘支持总预算锁定开关、一键优化配比与恢复基准：点击「一键优化配比」后总预算与基准偏差 ≤ 0.2%，且预测总收入严格高于基准总收入。",
+      "verification": "点击 [data-testid=budget-optimize] 后调用 window.__PRISM__.computeBudget() 断言 newTotal 接近 baseTotal 且 predRevenue > baseRevenue，点击 budget-reset 恢复 r=0。"
+    },
+    {
+      "id": "R26",
+      "category": "functional",
+      "weight": 1,
+      "statement": "「导出调度方案 CSV」按钮可触发浏览器真实下载，文件名为 prismbid_budget_plan_*.csv，内容含 6 个渠道行、表头与合计行。",
+      "verification": "Playwright expect_download 捕获 #budget-export-csv 点击下载，检查文件名正则匹配且内容含全部 6 个渠道名称与 TOTAL 行。"
+    },
+    {
+      "id": "R27",
+      "category": "quantitative",
+      "weight": 1,
+      "statement": "素材疲劳雷达三态计数准确（全渠道下健康 6、预警 6、已疲劳 6），四象限散点 SVG 绘制阈值参考虚线与三态彩色气泡，点击「仅已疲劳」过滤后仅展示 6 个疲劳气泡。",
+      "verification": "检查 #cnt-healthy/#cnt-warning/#cnt-fatigued 文本分别为 6/6/6；点击 [data-testid=cf-fatigued] 后 #bubble-svg circle.bubble 数量为 6 且 data-level 全为 fatigued，切回 cf-all 恢复 18 个。"
+    },
+    {
+      "id": "R28",
+      "category": "functional",
+      "weight": 1,
+      "statement": "点击任一素材卡片打开诊断详情弹窗，弹窗包含 14 天 CTR 与频次双轴 SVG 趋势图、原创 SVG 创意海报与疲劳诊断建议文案，可正常关闭。",
+      "verification": "点击首个 .creative-card 后 #creative-modal 可见，#modal-chart-svg 含 polyline 与 rect 元素，#modal-poster 含 svg，#modal-advice 含「诊断」，点 #modal-close 关闭。"
+    },
+    {
+      "id": "R29",
+      "category": "quantitative",
+      "weight": 1,
+      "statement": "定量准确性：默认近30天全渠道末次触点下，总消耗精确等于 campaigns_daily.json 汇总，KPI 归因收入与独立 Python 末次触点归因计算值误差 < 1 元，归因 ROAS = 归因收入/消耗。",
+      "verification": "评分脚本在 Python 端读取原始 JSON 独立重算末次触点收入，与页面 #kpi-revenue data-value、#kpi-roas data-value 对比。"
+    },
+    {
+      "id": "R30",
+      "category": "quantitative",
+      "weight": 1,
+      "statement": "多触点归因守恒性：对全部 3000 条旅程运行五种归因模型（及半衰期 48h / 首末权重 30%+50% 变体），各渠道分摊收入之和等于参与旅程 order_value 之和（误差 < 1 元）。",
+      "verification": "在浏览器内对 5 种模型调用 computeAttribution，检查 sum(byChannel revenue) - totalRevenue 及 totalRevenue - 有效订单金额之和均在容差内。"
+    },
+    {
+      "id": "R31",
+      "category": "functional",
+      "weight": 1,
+      "statement": "干净环境离线性：页面加载全过程 0 外部 HTTP/HTTPS 资源请求（无 CDN/外链字体/外链图片），控制台 0 error、0 pageerror。",
+      "verification": "监听 request 事件确认所有请求均为 127.0.0.1/localhost，收集 console(type=error) 与 pageerror 数组长度均为 0。"
+    }
+  ]
+}

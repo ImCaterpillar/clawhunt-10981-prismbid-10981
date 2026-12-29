@@ -1,0 +1,60 @@
+12:56:38 ========================================================================
+12:56:38 PrismBid 棱镜投放 — 干净环境 Playwright 自动验收开始
+12:56:38 参考成品路径: D:\clawhunt-work\build_10981\repo\02_reference_solution
+12:56:38 服务地址: http://127.0.0.1:12579 (本地临时 HTTP server, 零外网访问)
+12:56:38 ========================================================================
+12:56:38 [UNIQUENESS_CHECK_EXIT=0]
+12:56:38   [PASS] problem_id 为 10981
+12:56:38   [PASS] 客户子项编号 #02163 一致
+12:56:38   [PASS] 场景域为广告投放
+12:56:38   [PASS] 产品名称 PrismBid 棱镜投放 唯一命名
+12:56:38   [PASS] 主题色含棱镜青 #22D3EE
+12:56:38   [PASS] 专属布局签名不少于 5 条
+12:56:38   [PASS] 合成数据种子为 202602163
+12:56:38   [PASS] 唯一性声明非空且包含专属说明
+12:56:38   [PASS] 参考成品页面包含 PrismBid 棱镜投放
+12:56:38   [PASS] 原始需求 brief.md 明确包含 PrismBid 棱镜投放
+12:56:38   UNIQUENESS_CHECK_OK: 本作品为广告投放场景专属原创（problem_id=10981 / #02163）
+12:56:40 [R01] True | visual | brand='PrismBid 棱镜投放', logo_visible=True
+12:56:40 [R02] True | visual | body_bg=rgb(7, 11, 20) (亮度=12.7), cyan_accent=True
+12:56:40 [R03] True | visual | tabs=['总览驾驶舱', '多触点归因', '预算调度沙盘', '素材疲劳雷达'], active=overview
+12:56:40 [R04] True | visual | scrollWidth=1280, innerWidth=1280, 4_kpi_in_view=True
+12:56:40 [R05] True | visual | bars=30, line=True, slices=6, legend=6
+12:56:40 [R06] True | visual | headers_ok=True, rows=12, sparklines=12
+12:56:40 [SCREENSHOT] 已保存全新 1280x800 截图 -> 01_overview_dashboard.png
+12:56:41 [R07] True | functional | date=2026-12-10~2026-12-16, ui_spend=457371.17, py_7=457371.17, py_30=1853660.37
+12:56:41 [R08] True | functional | custom_range_spend_ui=409532.80, py=409532.80
+12:56:41 [R09] True | functional | kpi_after_rm=1228285.82, py=1228285.82, 巨量_in_table=False
+12:56:42 [R10] True | functional | before=1, after_channels=['ch_douyin', 'ch_tencent', 'ch_xhs', 'ch_baidu', 'ch_kuaishou', 'ch_bilibili'], kpi_spend=1853660
+12:56:42 [R11] True | functional | matched_rows=2, all_contain_直播间=True
+12:56:43 [R12] True | functional | rev=4500835.14, spend=1853660.37, search='', days=2026-11-17~2026-12-16
+12:56:43 [R13] True | functional | day_bars=30, week_bars=5, roas_legend='归因 ROAS (右轴)'
+12:56:43 [SCREENSHOT] 已保存全新 1280x800 截图 -> 02_trend_tooltip_crosshair.png
+12:56:44 [R14] True | functional | tooltip_visible=True, crosshair_op=1, hidden_after_leave=True
+12:56:44 [R15] True | functional | channels_after_legend=['ch_douyin', 'ch_tencent', 'ch_baidu', 'ch_kuaishou', 'ch_bilibili'], center_before=¥450.1万, center_after=¥129.7万
+12:56:44 [R16] True | functional | sort1_range=5.8548~1.5332, sort2_range=1.5332~5.8548
+12:56:45 [SCREENSHOT] 已保存全新 1280x800 截图 -> 03_campaign_drawer_drilldown.png
+12:56:45 [R17] True | functional | drawer_open=True, title='双12好物笔记-搜索', closed_by_esc=True
+12:56:45 [R18] True | quantitative | touchWeights_math={'sumOk': True, 'lcLast': True, 'fcFirst': True, 'linEqual': True}
+12:56:47 [R19] True | quantitative | xhs_first=1182513>last=447123, baidu_first=584675<last=1246850, linear_overview_kpi_diff=0.0000
+12:56:47 [R20] True | quantitative | halflife_label=24h, last_touch_w: 0.5288 -> 0.6918, channel_dist_changed=True
+12:56:47 [R21] True | quantitative | sliders_first=50%, last=40%, sum=90%<=90%, default_40_20_40_ok=True
+12:56:48 [SCREENSHOT] 已保存全新 1280x800 截图 -> 04_attribution_lab_linear.png
+12:56:48 [R22] True | quantitative | view_through_diff=True, inflation=+25.5%, checkbox_toggled_to=False
+12:56:48 [R23] True | functional | attr_bars=6, path_dist_items=5, top_paths=6, formula_len=59
+12:56:49 [R24] True | quantitative | slider_pct=+30%, base_pred=4500835 -> new_pred=4728316, curve_svg_dots=6
+12:56:49 [SCREENSHOT] 已保存全新 1280x800 截图 -> 05_budget_sandbox_optimized.png
+12:56:49 [R25] True | functional | opt_newTotal=1854008 vs base=1853660, opt_pred=4657853 > base_pred=4500835, reset_delta=0
+12:56:51 [R26] True | functional | filename=prismbid_budget_plan_2026-11-17_2026-12-16.csv, size_chars=619, all_channels=True, has_TOTAL=True
+12:56:51 [SCREENSHOT] 已保存全新 1280x800 截图 -> 06_creative_fatigue_radar.png
+12:56:52 [R27] True | quantitative | counts=6/6/6, bubbles all=18, filtered=6 ({'fatigued'}), restored=18
+12:56:52 [R28] True | functional | modal_visible=True, poly=True, freq_bars=True, poster_svg=True, closed=True
+12:56:52 [R29] True | quantitative | spend UI=1853660.37/PY=1853660.37, attrRev UI=4500835.14/PY=4500835.14, ROAS UI=2.4281/PY=2.4281
+12:56:52 [R30] True | quantitative | last_click:py=4500835.14/js=4500835.14(diff=0.0000,ch_diff=0.0000) | first_click:py=4500835.14/js=4500835.14(diff=0.0000,ch_diff=0.0000) | linear:py=4500835.14/js=4500835.14(diff=0.0000,ch_diff=0.0037) | time_decay:py=4500835.14/js=4500835.14(diff=0.0000,ch_diff=0.0013) | position_based:py=4500835.14/js=4500835.14(diff=0.0000,ch_diff=0.0031)
+12:56:52 [R31] True | functional | external_requests=0, console_errors=0, page_errors=0; errors_sample=[]
+12:56:53 ------------------------------------------------------------------------
+12:56:53 控制台错误数 (console error): 0
+12:56:53 页面未捕获异常数 (pageerror): 0
+12:56:53 外部网络请求数 (external requests): 0
+12:56:53 Rubric 结果汇总: 31/31 为 True | ALL_TRUE = True | 得分率 = 100.00%
+12:56:53 CLEAN_VERIFY_PASS: 控制台 0 报错，全部 31 条布尔验收判据均为 True。

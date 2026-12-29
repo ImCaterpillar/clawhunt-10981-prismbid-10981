@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "product": "PrismBid 棱镜投放",
+    "seed": 202602163,
+    "start_date": "2026-11-17",
+    "end_date": "2026-12-16",
+    "days": 30,
+    "provenance": "100% synthetic, generated deterministically with Python random seed 202602163; contains no real production or personal data."
+  },
+  "curves": [
+    {
+      "channel_id": "ch_douyin",
+      "channel_name": "巨量引擎",
+      "color": "#22D3EE",
+      "x0": 625374.55,
+      "r0": 1600517.36,
+      "exponent": 0.76,
+      "min_budget": 20000,
+      "max_budget": 1500000,
+      "samples": [
+        {
+          "spend": 312687.28,
+          "revenue": 945099.63,
+          "roas": 3.0225
+        },
+        {
+          "spend": 469030.91,
+          "revenue": 1286195.39,
+          "roas": 2.7422
+        },
+        {
+          "spend": 625374.55,
+          "revenue": 1600517.36,
+          "roas": 2.5593
+        },
+        {
+          "spend": 781718.19,
+          "revenue": 1896321.63,
+          "roas": 2.4258
+        },
+        {
+          "spend": 938061.83,
+          "revenue": 2178159.84,
+          "roas": 2.322
+        },
+        {
+          "spend": 1094405.46,
+          "revenue": 2448890.16,
+          "roas": 2.2376
+        }
+      ]
+    },
+    {
+      "channel_id": "ch_tencent",
+      "channel_name": "腾讯广告",
+      "color": "#34D399",
+      "x0": 419097.99,
+      "r0": 944721.52,
+      "exponent": 0.83,
+      "min_budget": 20000,
+      "max_budget": 1500000,
+      "samples": [
+        {
+          "spend": 209548.99,
+          "revenue": 531433.48,
+          "roas": 2.5361
+        },
+        {
+          "spend": 314323.49,
+          "revenue": 744054.34,
+          "roas": 2.3672
+        },
+        {
+          "spend": 419097.99,
+          "revenue": 944721.52,
+          "roas": 2.2542
+        },
+        {
+          "spend": 523872.49,
+          "revenue": 1136944.12,
+          "roas": 2.1703
+        },
+        {
+          "spend": 628646.98,
+          "revenue": 1322694.52,
+          "roas": 2.104
+        },
+        {
+          "spend": 733421.48,
+          "revenue": 1503229.84,
+          "roas": 2.0496
+        }
+      ]
+    },
+    {
+      "channel_id": "ch_xhs",
+      "channel_name": "小红书聚光",
+      "color": "#FB7185",
+      "x0": 290868.41,
+      "r0": 887183.52,
+      "exponent": 0.87,
+      "min_budget": 20000,
+      "max_budget": 1500000,
+      "samples": [
+        {
+          "spend": 145434.2,
+          "revenue": 485419.67,
+          "roas": 3.3377
+        },
+        {
+          "spend": 218151.31,
+          "revenue": 690743.43,
+          "roas": 3.1664
+        },
+        {
+          "spend": 290868.41,
+          "revenue": 887183.52,
+          "roas": 3.0501
+        },
+        {
+          "spend": 363585.51,
+          "revenue": 1077271.52,
+          "roas": 2.9629
+        },
+        {
+          "spend": 436302.61,
+          "revenue": 1262446.15,
+          "roas": 2.8935
+        },
+        {
+          "spend": 509019.72,
+          "revenue": 1443632.23,
+          "roas": 2.8361
+        }
+      ]
+    },
+    {
+      "channel_id": "ch_baidu",
+      "channel_name": "百度营销",
+      "color": "#60A5FA",
+      "x0": 213741.09,
+      "r0": 519943.72,
+      "exponent": 0.72,
+      "min_budget": 20000,
+      "max_budget": 1500000,
+      "samples": [
+        {
+          "spend": 106870.54,
+          "revenue": 315656.5,
+          "roas": 2.9536
+        },
+        {
+          "spend": 160305.82,
+          "revenue": 422669.05,
+          "roas": 2.6366
+        },
+        {
+          "spend": 213741.09,
+          "revenue": 519943.72,
+          "roas": 2.4326
+        },
+        {
+          "spend": 267176.36,
+          "revenue": 610564.5,
+          "roas": 2.2852
+        },
+        {
+          "spend": 320611.64,
+          "revenue": 696212.86,
+          "roas": 2.1715
+        },
+        {
+          "spend": 374046.91,
+          "revenue": 777935.75,
+          "roas": 2.0798
+        }
+      ]
+    },
+    {
+      "channel_id": "ch_kuaishou",
+      "channel_name": "快手磁力",
+      "color": "#FBBF24",
+      "x0": 177023.22,
+      "r0": 330350.92,
+      "exponent": 0.7,
+      "min_budget": 20000,
+      "max_budget": 1500000,
+      "samples": [
+        {
+          "spend": 88511.61,
+          "revenue": 203354.84,
+          "roas": 2.2975
+        },
+        {
+          "spend": 132767.42,
+          "revenue": 270096.16,
+          "roas": 2.0344
+        },
+        {
+          "spend": 177023.22,
+          "revenue": 330350.92,
+          "roas": 1.8661
+        },
+        {
+          "spend": 221279.02,
+          "revenue": 386200.23,
+          "roas": 1.7453
+        },
+        {
+          "spend": 265534.83,
+          "revenue": 438772.5,
+          "roas": 1.6524
+        },
+        {
+          "spend": 309790.64,
+          "revenue": 488767.31,
+          "roas": 1.5777
+        }
+      ]
+    },
+    {
+      "channel_id": "ch_bilibili",
+      "channel_name": "B站花火",
+      "color": "#A78BFA",
+      "x0": 127555.11,
+      "r0": 218118.28,
+      "exponent": 0.81,
+      "min_budget": 20000,
+      "max_budget": 1500000,
+      "samples": [
+        {
+          "spend": 63777.56,
+          "revenue": 124410.71,
+          "roas": 1.9507
+        },
+        {
+          "spend": 95666.33,
+          "revenue": 172779.29,
+          "roas": 1.8061
+        },
+        {
+          "spend": 127555.11,
+          "revenue": 218118.28,
+          "roas": 1.71
+        },
+        {
+          "spend": 159443.89,
+          "revenue": 261329.94,
+          "roas": 1.639
+        },
+        {
+          "spend": 191332.67,
+          "revenue": 302918.63,
+          "roas": 1.5832
+        },
+        {
+          "spend": 223221.44,
+          "revenue": 343204.43,
+          "roas": 1.5375
+        }
+      ]
+    }
+  ]
+}

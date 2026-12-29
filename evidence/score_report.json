@@ -1,0 +1,204 @@
+{
+  "problem_id": 10981,
+  "scenario_code": "#02163-10981",
+  "product": "PrismBid 棱镜投放",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "total_criteria": 31,
+  "passed_criteria": 31,
+  "score_ratio": 1.0,
+  "all_true": true,
+  "console_errors": [],
+  "page_errors": [],
+  "external_requests": [],
+  "results": [
+    {
+      "id": "R01",
+      "category": "visual",
+      "pass": true,
+      "detail": "brand='PrismBid 棱镜投放', logo_visible=True"
+    },
+    {
+      "id": "R02",
+      "category": "visual",
+      "pass": true,
+      "detail": "body_bg=rgb(7, 11, 20) (亮度=12.7), cyan_accent=True"
+    },
+    {
+      "id": "R03",
+      "category": "visual",
+      "pass": true,
+      "detail": "tabs=['总览驾驶舱', '多触点归因', '预算调度沙盘', '素材疲劳雷达'], active=overview"
+    },
+    {
+      "id": "R04",
+      "category": "visual",
+      "pass": true,
+      "detail": "scrollWidth=1280, innerWidth=1280, 4_kpi_in_view=True"
+    },
+    {
+      "id": "R05",
+      "category": "visual",
+      "pass": true,
+      "detail": "bars=30, line=True, slices=6, legend=6"
+    },
+    {
+      "id": "R06",
+      "category": "visual",
+      "pass": true,
+      "detail": "headers_ok=True, rows=12, sparklines=12"
+    },
+    {
+      "id": "R07",
+      "category": "functional",
+      "pass": true,
+      "detail": "date=2026-12-10~2026-12-16, ui_spend=457371.17, py_7=457371.17, py_30=1853660.37"
+    },
+    {
+      "id": "R08",
+      "category": "functional",
+      "pass": true,
+      "detail": "custom_range_spend_ui=409532.80, py=409532.80"
+    },
+    {
+      "id": "R09",
+      "category": "functional",
+      "pass": true,
+      "detail": "kpi_after_rm=1228285.82, py=1228285.82, 巨量_in_table=False"
+    },
+    {
+      "id": "R10",
+      "category": "functional",
+      "pass": true,
+      "detail": "before=1, after_channels=['ch_douyin', 'ch_tencent', 'ch_xhs', 'ch_baidu', 'ch_kuaishou', 'ch_bilibili'], kpi_spend=1853660"
+    },
+    {
+      "id": "R11",
+      "category": "functional",
+      "pass": true,
+      "detail": "matched_rows=2, all_contain_直播间=True"
+    },
+    {
+      "id": "R12",
+      "category": "functional",
+      "pass": true,
+      "detail": "rev=4500835.14, spend=1853660.37, search='', days=2026-11-17~2026-12-16"
+    },
+    {
+      "id": "R13",
+      "category": "functional",
+      "pass": true,
+      "detail": "day_bars=30, week_bars=5, roas_legend='归因 ROAS (右轴)'"
+    },
+    {
+      "id": "R14",
+      "category": "functional",
+      "pass": true,
+      "detail": "tooltip_visible=True, crosshair_op=1, hidden_after_leave=True"
+    },
+    {
+      "id": "R15",
+      "category": "functional",
+      "pass": true,
+      "detail": "channels_after_legend=['ch_douyin', 'ch_tencent', 'ch_baidu', 'ch_kuaishou', 'ch_bilibili'], center_before=¥450.1万, center_after=¥129.7万"
+    },
+    {
+      "id": "R16",
+      "category": "functional",
+      "pass": true,
+      "detail": "sort1_range=5.8548~1.5332, sort2_range=1.5332~5.8548"
+    },
+    {
+      "id": "R17",
+      "category": "functional",
+      "pass": true,
+      "detail": "drawer_open=True, title='双12好物笔记-搜索', closed_by_esc=True"
+    },
+    {
+      "id": "R18",
+      "category": "quantitative",
+      "pass": true,
+      "detail": "touchWeights_math={'sumOk': True, 'lcLast': True, 'fcFirst': True, 'linEqual': True}"
+    },
+    {
+      "id": "R19",
+      "category": "quantitative",
+      "pass": true,
+      "detail": "xhs_first=1182513>last=447123, baidu_first=584675<last=1246850, linear_overview_kpi_diff=0.0000"
+    },
+    {
+      "id": "R20",
+      "category": "quantitative",
+      "pass": true,
+      "detail": "halflife_label=24h, last_touch_w: 0.5288 -> 0.6918, channel_dist_changed=True"
+    },
+    {
+      "id": "R21",
+      "category": "quantitative",
+      "pass": true,
+      "detail": "sliders_first=50%, last=40%, sum=90%<=90%, default_40_20_40_ok=True"
+    },
+    {
+      "id": "R22",
+      "category": "quantitative",
+      "pass": true,
+      "detail": "view_through_diff=True, inflation=+25.5%, checkbox_toggled_to=False"
+    },
+    {
+      "id": "R23",
+      "category": "functional",
+      "pass": true,
+      "detail": "attr_bars=6, path_dist_items=5, top_paths=6, formula_len=59"
+    },
+    {
+      "id": "R24",
+      "category": "quantitative",
+      "pass": true,
+      "detail": "slider_pct=+30%, base_pred=4500835 -> new_pred=4728316, curve_svg_dots=6"
+    },
+    {
+      "id": "R25",
+      "category": "functional",
+      "pass": true,
+      "detail": "opt_newTotal=1854008 vs base=1853660, opt_pred=4657853 > base_pred=4500835, reset_delta=0"
+    },
+    {
+      "id": "R26",
+      "category": "functional",
+      "pass": true,
+      "detail": "filename=prismbid_budget_plan_2026-11-17_2026-12-16.csv, size_chars=619, all_channels=True, has_TOTAL=True"
+    },
+    {
+      "id": "R27",
+      "category": "quantitative",
+      "pass": true,
+      "detail": "counts=6/6/6, bubbles all=18, filtered=6 ({'fatigued'}), restored=18"
+    },
+    {
+      "id": "R28",
+      "category": "functional",
+      "pass": true,
+      "detail": "modal_visible=True, poly=True, freq_bars=True, poster_svg=True, closed=True"
+    },
+    {
+      "id": "R29",
+      "category": "quantitative",
+      "pass": true,
+      "detail": "spend UI=1853660.37/PY=1853660.37, attrRev UI=4500835.14/PY=4500835.14, ROAS UI=2.4281/PY=2.4281"
+    },
+    {
+      "id": "R30",
+      "category": "quantitative",
+      "pass": true,
+      "detail": "last_click:py=4500835.14/js=4500835.14(diff=0.0000,ch_diff=0.0000) | first_click:py=4500835.14/js=4500835.14(diff=0.0000,ch_diff=0.0000) | linear:py=4500835.14/js=4500835.14(diff=0.0000,ch_diff=0.0037) | time_decay:py=4500835.14/js=4500835.14(diff=0.0000,ch_diff=0.0013) | position_based:py=4500835.14/js=4500835.14(diff=0.0000,ch_diff=0.0031)"
+    },
+    {
+      "id": "R31",
+      "category": "functional",
+      "pass": true,
+      "detail": "external_requests=0, console_errors=0, page_errors=0; errors_sample=[]"
+    }
+  ]
+}

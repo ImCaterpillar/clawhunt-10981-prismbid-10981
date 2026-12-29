@@ -1,0 +1,34 @@
+{
+  "problem_id": 10981,
+  "scenario_code": "#02163-10981",
+  "platform_order_title": "[客户代发] B1 Visual Coding 数据看板·广告投放·困难·#02163",
+  "task_type": "B1 Visual Coding 数据看板",
+  "scenario_domain": "广告投放 / 多触点归因 / 预算边际调度 / 素材疲劳监测",
+  "product_name": "PrismBid 棱镜投放 · 全域归因决策中枢",
+  "product_brand_en": "PrismBid",
+  "product_brand_zh": "棱镜投放",
+  "unique_slogan": "把每一笔预算，折射到真实的增长点",
+  "theme": {
+    "mode": "dark",
+    "background": "#070B14",
+    "surface": "#0F1A2E",
+    "primary_accent": "#22D3EE",
+    "secondary_accents": ["#A78BFA", "#FB7185", "#34D399"],
+    "brand_motif": "棱镜三角形折射光谱 SVG 图标 + 四视图 Tab 顶部导航 + 右侧抽屉下钻 + 四象限疲劳气泡图"
+  },
+  "layout_signature": [
+    "顶部棱镜Logo + 总览驾驶舱/多触点归因/预算调度沙盘/素材疲劳雷达 4个一级Tab",
+    "全局筛选栏：日期快捷+自定义起止日期、6渠道多选Chip、计划关键词搜索、归因模型选择、重置筛选",
+    "总览：4张带Sparkline与环比的KPI卡 + 双轴柱线趋势图 + 渠道收入份额Donut环图 + 可排序广告计划明细表",
+    "多触点归因：5种归因模型(含时间衰减半衰期滑块与U型首尾权重滑块) + View-through开关 + 路径长度分布与Top路径",
+    "预算沙盘：6渠道边际递减滑块 + 总预算锁定 + 一键优化配比 + 幂函数响应曲线对比图 + CSV方案导出",
+    "素材疲劳：四象限频次×CTR衰减气泡散点图 + 三态过滤胶囊 + 14天双轴走势弹窗 + 代码生成SVG创意海报"
+  ],
+  "dataset_seed": 202602163,
+  "data_window": {
+    "start": "2026-11-17",
+    "end": "2026-12-16",
+    "days": 30
+  },
+  "uniqueness_statement": "本作品 PrismBid 棱镜投放（problem_id=10981, 客户子项编号 #02163）为广告投放多触点归因与预算调度场景单题专属原创设计与实现，产品命名、棱镜光谱视觉母题、归因模型实验室与预算边际响应曲线联动沙盘均为本题专属特征，不与其他 B1 看板订单共用成品。"
+}

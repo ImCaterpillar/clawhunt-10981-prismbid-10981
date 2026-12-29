@@ -1,0 +1,2594 @@
+[
+ {
+  "creative_id": "cr_001",
+  "channel_id": "ch_douyin",
+  "channel_name": "巨量引擎",
+  "title": "痛点开场3秒钩子-双12机制版",
+  "format": "竖屏短视频 15s",
+  "fatigue_level": "fatigued",
+  "first_ctr": 0.03654,
+  "last_ctr": 0.01535,
+  "ctr_decay_pct": -57.99,
+  "avg_frequency_last3": 8.38,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 300680,
+    "clicks": 10988,
+    "ctr": 0.03654,
+    "frequency": 2.1,
+    "cpm": 33.65,
+    "spend": 10116.72
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 417258,
+    "clicks": 14568,
+    "ctr": 0.03491,
+    "frequency": 2.62,
+    "cpm": 35.6,
+    "spend": 14854.34
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 241587,
+    "clicks": 8040,
+    "ctr": 0.03328,
+    "frequency": 3.15,
+    "cpm": 38.21,
+    "spend": 9231.44
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 431720,
+    "clicks": 13665,
+    "ctr": 0.03165,
+    "frequency": 3.67,
+    "cpm": 36.65,
+    "spend": 15821.13
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 183739,
+    "clicks": 5516,
+    "ctr": 0.03002,
+    "frequency": 4.19,
+    "cpm": 38.54,
+    "spend": 7080.52
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 415111,
+    "clicks": 11785,
+    "ctr": 0.02839,
+    "frequency": 4.72,
+    "cpm": 35.95,
+    "spend": 14925.16
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 252598,
+    "clicks": 6759,
+    "ctr": 0.02676,
+    "frequency": 5.24,
+    "cpm": 43.44,
+    "spend": 10972.51
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 283454,
+    "clicks": 7123,
+    "ctr": 0.02513,
+    "frequency": 5.76,
+    "cpm": 42.13,
+    "spend": 11942.25
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 302022,
+    "clicks": 7097,
+    "ctr": 0.0235,
+    "frequency": 6.28,
+    "cpm": 45.52,
+    "spend": 13748.42
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 381885,
+    "clicks": 8351,
+    "ctr": 0.02187,
+    "frequency": 6.81,
+    "cpm": 41.51,
+    "spend": 15853.44
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 274783,
+    "clicks": 5561,
+    "ctr": 0.02024,
+    "frequency": 7.33,
+    "cpm": 45.02,
+    "spend": 12371.04
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 167801,
+    "clicks": 3122,
+    "ctr": 0.01861,
+    "frequency": 7.85,
+    "cpm": 49.32,
+    "spend": 8276.41
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 366078,
+    "clicks": 6215,
+    "ctr": 0.01698,
+    "frequency": 8.38,
+    "cpm": 46.99,
+    "spend": 17202.71
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 293723,
+    "clicks": 4508,
+    "ctr": 0.01535,
+    "frequency": 8.9,
+    "cpm": 48.69,
+    "spend": 14301.04
+   }
+  ],
+  "palette": [
+   "#22D3EE",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_002",
+  "channel_id": "ch_douyin",
+  "channel_name": "巨量引擎",
+  "title": "达人实测对比-前后反差版",
+  "format": "竖屏短视频 22s",
+  "fatigue_level": "warning",
+  "first_ctr": 0.04017,
+  "last_ctr": 0.02892,
+  "ctr_decay_pct": -28.01,
+  "avg_frequency_last3": 4.2,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 299555,
+    "clicks": 12033,
+    "ctr": 0.04017,
+    "frequency": 1.8,
+    "cpm": 32.1,
+    "spend": 9615.01
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 397052,
+    "clicks": 15606,
+    "ctr": 0.03931,
+    "frequency": 2.0,
+    "cpm": 31.0,
+    "spend": 12309.85
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 435569,
+    "clicks": 16743,
+    "ctr": 0.03844,
+    "frequency": 2.2,
+    "cpm": 29.55,
+    "spend": 12871.33
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 284860,
+    "clicks": 10703,
+    "ctr": 0.03757,
+    "frequency": 2.4,
+    "cpm": 32.6,
+    "spend": 9286.85
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 187134,
+    "clicks": 6869,
+    "ctr": 0.03671,
+    "frequency": 2.6,
+    "cpm": 31.79,
+    "spend": 5948.76
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 352834,
+    "clicks": 12647,
+    "ctr": 0.03584,
+    "frequency": 2.8,
+    "cpm": 30.99,
+    "spend": 10933.43
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 193255,
+    "clicks": 6759,
+    "ctr": 0.03498,
+    "frequency": 3.0,
+    "cpm": 34.86,
+    "spend": 6737.84
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 243994,
+    "clicks": 8323,
+    "ctr": 0.03411,
+    "frequency": 3.2,
+    "cpm": 33.06,
+    "spend": 8066.51
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 319618,
+    "clicks": 10626,
+    "ctr": 0.03325,
+    "frequency": 3.4,
+    "cpm": 35.87,
+    "spend": 11465.39
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 206622,
+    "clicks": 6691,
+    "ctr": 0.03238,
+    "frequency": 3.6,
+    "cpm": 36.21,
+    "spend": 7482.67
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 313105,
+    "clicks": 9868,
+    "ctr": 0.03152,
+    "frequency": 3.8,
+    "cpm": 36.81,
+    "spend": 11526.66
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 261933,
+    "clicks": 8029,
+    "ctr": 0.03065,
+    "frequency": 4.0,
+    "cpm": 34.83,
+    "spend": 9122.95
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 201579,
+    "clicks": 6004,
+    "ctr": 0.02979,
+    "frequency": 4.2,
+    "cpm": 35.49,
+    "spend": 7153.56
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 261617,
+    "clicks": 7566,
+    "ctr": 0.02892,
+    "frequency": 4.4,
+    "cpm": 34.73,
+    "spend": 9086.62
+   }
+  ],
+  "palette": [
+   "#22D3EE",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_003",
+  "channel_id": "ch_douyin",
+  "channel_name": "巨量引擎",
+  "title": "直播间福利贴片-限时券版",
+  "format": "直播间切片 12s",
+  "fatigue_level": "healthy",
+  "first_ctr": 0.04113,
+  "last_ctr": 0.04289,
+  "ctr_decay_pct": 4.28,
+  "avg_frequency_last3": 1.95,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 211262,
+    "clicks": 8689,
+    "ctr": 0.04113,
+    "frequency": 1.4,
+    "cpm": 27.03,
+    "spend": 5710.19
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 427096,
+    "clicks": 18332,
+    "ctr": 0.04292,
+    "frequency": 1.45,
+    "cpm": 30.38,
+    "spend": 12975.26
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 426491,
+    "clicks": 17120,
+    "ctr": 0.04014,
+    "frequency": 1.49,
+    "cpm": 29.01,
+    "spend": 12374.56
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 349502,
+    "clicks": 14919,
+    "ctr": 0.04269,
+    "frequency": 1.54,
+    "cpm": 27.43,
+    "spend": 9587.97
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 234148,
+    "clicks": 9253,
+    "ctr": 0.03952,
+    "frequency": 1.58,
+    "cpm": 28.95,
+    "spend": 6777.53
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 389173,
+    "clicks": 16157,
+    "ctr": 0.04152,
+    "frequency": 1.63,
+    "cpm": 29.97,
+    "spend": 11663.41
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 302474,
+    "clicks": 12630,
+    "ctr": 0.04176,
+    "frequency": 1.68,
+    "cpm": 27.96,
+    "spend": 8458.66
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 414331,
+    "clicks": 16407,
+    "ctr": 0.0396,
+    "frequency": 1.72,
+    "cpm": 27.82,
+    "spend": 11525.17
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 356637,
+    "clicks": 14963,
+    "ctr": 0.04196,
+    "frequency": 1.77,
+    "cpm": 31.52,
+    "spend": 11240.78
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 246288,
+    "clicks": 9810,
+    "ctr": 0.03983,
+    "frequency": 1.82,
+    "cpm": 29.37,
+    "spend": 7234.48
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 159903,
+    "clicks": 6458,
+    "ctr": 0.04039,
+    "frequency": 1.86,
+    "cpm": 28.91,
+    "spend": 4623.51
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 357946,
+    "clicks": 15041,
+    "ctr": 0.04202,
+    "frequency": 1.91,
+    "cpm": 31.76,
+    "spend": 11367.4
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 175689,
+    "clicks": 7077,
+    "ctr": 0.04028,
+    "frequency": 1.95,
+    "cpm": 31.48,
+    "spend": 5530.34
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 186308,
+    "clicks": 7990,
+    "ctr": 0.04289,
+    "frequency": 2.0,
+    "cpm": 28.29,
+    "spend": 5270.62
+   }
+  ],
+  "palette": [
+   "#22D3EE",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_004",
+  "channel_id": "ch_tencent",
+  "channel_name": "腾讯广告",
+  "title": "视频号口播-3个避坑指南",
+  "format": "横版口播 30s",
+  "fatigue_level": "fatigued",
+  "first_ctr": 0.02841,
+  "last_ctr": 0.01193,
+  "ctr_decay_pct": -58.01,
+  "avg_frequency_last3": 8.38,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 326414,
+    "clicks": 9272,
+    "ctr": 0.02841,
+    "frequency": 2.1,
+    "cpm": 34.31,
+    "spend": 11198.21
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 198612,
+    "clicks": 5389,
+    "ctr": 0.02714,
+    "frequency": 2.62,
+    "cpm": 36.11,
+    "spend": 7172.7
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 430338,
+    "clicks": 11133,
+    "ctr": 0.02587,
+    "frequency": 3.15,
+    "cpm": 32.57,
+    "spend": 14015.67
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 402534,
+    "clicks": 9903,
+    "ctr": 0.0246,
+    "frequency": 3.67,
+    "cpm": 38.72,
+    "spend": 15585.99
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 271883,
+    "clicks": 6344,
+    "ctr": 0.02334,
+    "frequency": 4.19,
+    "cpm": 36.15,
+    "spend": 9829.3
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 369349,
+    "clicks": 8151,
+    "ctr": 0.02207,
+    "frequency": 4.72,
+    "cpm": 37.29,
+    "spend": 13771.76
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 243654,
+    "clicks": 5068,
+    "ctr": 0.0208,
+    "frequency": 5.24,
+    "cpm": 40.41,
+    "spend": 9846.65
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 315188,
+    "clicks": 6156,
+    "ctr": 0.01953,
+    "frequency": 5.76,
+    "cpm": 43.37,
+    "spend": 13669.81
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 331752,
+    "clicks": 6060,
+    "ctr": 0.01827,
+    "frequency": 6.28,
+    "cpm": 43.63,
+    "spend": 14474.1
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 342298,
+    "clicks": 5818,
+    "ctr": 0.017,
+    "frequency": 6.81,
+    "cpm": 42.2,
+    "spend": 14443.56
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 299248,
+    "clicks": 4707,
+    "ctr": 0.01573,
+    "frequency": 7.33,
+    "cpm": 45.07,
+    "spend": 13486.44
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 371695,
+    "clicks": 5376,
+    "ctr": 0.01447,
+    "frequency": 7.85,
+    "cpm": 42.33,
+    "spend": 15732.35
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 296115,
+    "clicks": 3908,
+    "ctr": 0.0132,
+    "frequency": 8.38,
+    "cpm": 50.17,
+    "spend": 14856.69
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 389131,
+    "clicks": 4642,
+    "ctr": 0.01193,
+    "frequency": 8.9,
+    "cpm": 48.63,
+    "spend": 18922.46
+   }
+  ],
+  "palette": [
+   "#34D399",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_005",
+  "channel_id": "ch_tencent",
+  "channel_name": "腾讯广告",
+  "title": "朋友圈九宫格-学员证言",
+  "format": "九宫格图文",
+  "fatigue_level": "warning",
+  "first_ctr": 0.02974,
+  "last_ctr": 0.02141,
+  "ctr_decay_pct": -28.01,
+  "avg_frequency_last3": 4.2,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 405079,
+    "clicks": 12045,
+    "ctr": 0.02974,
+    "frequency": 1.8,
+    "cpm": 30.1,
+    "spend": 12193.14
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 315035,
+    "clicks": 9166,
+    "ctr": 0.0291,
+    "frequency": 2.0,
+    "cpm": 30.54,
+    "spend": 9622.01
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 300757,
+    "clicks": 8558,
+    "ctr": 0.02846,
+    "frequency": 2.2,
+    "cpm": 31.06,
+    "spend": 9342.61
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 384361,
+    "clicks": 10691,
+    "ctr": 0.02782,
+    "frequency": 2.4,
+    "cpm": 33.35,
+    "spend": 12818.95
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 308690,
+    "clicks": 8388,
+    "ctr": 0.02718,
+    "frequency": 2.6,
+    "cpm": 33.91,
+    "spend": 10469.14
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 417737,
+    "clicks": 11084,
+    "ctr": 0.02653,
+    "frequency": 2.8,
+    "cpm": 33.28,
+    "spend": 13900.42
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 322814,
+    "clicks": 8359,
+    "ctr": 0.02589,
+    "frequency": 3.0,
+    "cpm": 32.98,
+    "spend": 10646.66
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 339328,
+    "clicks": 8569,
+    "ctr": 0.02525,
+    "frequency": 3.2,
+    "cpm": 36.76,
+    "spend": 12474.5
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 278657,
+    "clicks": 6858,
+    "ctr": 0.02461,
+    "frequency": 3.4,
+    "cpm": 31.99,
+    "spend": 8913.42
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 320686,
+    "clicks": 7687,
+    "ctr": 0.02397,
+    "frequency": 3.6,
+    "cpm": 37.7,
+    "spend": 12090.22
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 316320,
+    "clicks": 7380,
+    "ctr": 0.02333,
+    "frequency": 3.8,
+    "cpm": 36.64,
+    "spend": 11589.13
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 388672,
+    "clicks": 8819,
+    "ctr": 0.02269,
+    "frequency": 4.0,
+    "cpm": 34.72,
+    "spend": 13492.97
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 340689,
+    "clicks": 7512,
+    "ctr": 0.02205,
+    "frequency": 4.2,
+    "cpm": 36.58,
+    "spend": 12461.3
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 168927,
+    "clicks": 3616,
+    "ctr": 0.02141,
+    "frequency": 4.4,
+    "cpm": 35.16,
+    "spend": 5939.54
+   }
+  ],
+  "palette": [
+   "#34D399",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_006",
+  "channel_id": "ch_tencent",
+  "channel_name": "腾讯广告",
+  "title": "小程序卡片-0元试听钩子",
+  "format": "卡片大图",
+  "fatigue_level": "healthy",
+  "first_ctr": 0.03486,
+  "last_ctr": 0.03275,
+  "ctr_decay_pct": -6.05,
+  "avg_frequency_last3": 1.95,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 280135,
+    "clicks": 9766,
+    "ctr": 0.03486,
+    "frequency": 1.4,
+    "cpm": 28.18,
+    "spend": 7893.69
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 353957,
+    "clicks": 11509,
+    "ctr": 0.03252,
+    "frequency": 1.45,
+    "cpm": 29.93,
+    "spend": 10595.14
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 400361,
+    "clicks": 12838,
+    "ctr": 0.03207,
+    "frequency": 1.49,
+    "cpm": 28.89,
+    "spend": 11567.49
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 270758,
+    "clicks": 8865,
+    "ctr": 0.03274,
+    "frequency": 1.54,
+    "cpm": 29.79,
+    "spend": 8066.05
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 304573,
+    "clicks": 10676,
+    "ctr": 0.03505,
+    "frequency": 1.58,
+    "cpm": 27.57,
+    "spend": 8396.88
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 407421,
+    "clicks": 13462,
+    "ctr": 0.03304,
+    "frequency": 1.63,
+    "cpm": 27.71,
+    "spend": 11290.41
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 327260,
+    "clicks": 11393,
+    "ctr": 0.03482,
+    "frequency": 1.68,
+    "cpm": 29.69,
+    "spend": 9716.87
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 348117,
+    "clicks": 12061,
+    "ctr": 0.03465,
+    "frequency": 1.72,
+    "cpm": 28.9,
+    "spend": 10060.85
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 408141,
+    "clicks": 13020,
+    "ctr": 0.0319,
+    "frequency": 1.77,
+    "cpm": 31.34,
+    "spend": 12789.78
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 345498,
+    "clicks": 11660,
+    "ctr": 0.03375,
+    "frequency": 1.82,
+    "cpm": 31.11,
+    "spend": 10746.87
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 211402,
+    "clicks": 6895,
+    "ctr": 0.03262,
+    "frequency": 1.86,
+    "cpm": 32.45,
+    "spend": 6860.98
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 176802,
+    "clicks": 5957,
+    "ctr": 0.03369,
+    "frequency": 1.91,
+    "cpm": 33.0,
+    "spend": 5833.7
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 388855,
+    "clicks": 12699,
+    "ctr": 0.03266,
+    "frequency": 1.95,
+    "cpm": 30.67,
+    "spend": 11927.19
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 358021,
+    "clicks": 11724,
+    "ctr": 0.03275,
+    "frequency": 2.0,
+    "cpm": 29.75,
+    "spend": 10652.15
+   }
+  ],
+  "palette": [
+   "#34D399",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_007",
+  "channel_id": "ch_xhs",
+  "channel_name": "小红书聚光",
+  "title": "对比测评表-红黑榜合集",
+  "format": "图文笔记 6图",
+  "fatigue_level": "fatigued",
+  "first_ctr": 0.04527,
+  "last_ctr": 0.01901,
+  "ctr_decay_pct": -58.01,
+  "avg_frequency_last3": 8.38,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 323614,
+    "clicks": 14651,
+    "ctr": 0.04527,
+    "frequency": 2.1,
+    "cpm": 32.92,
+    "spend": 10654.28
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 268147,
+    "clicks": 11598,
+    "ctr": 0.04325,
+    "frequency": 2.62,
+    "cpm": 31.75,
+    "spend": 8512.88
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 448374,
+    "clicks": 18488,
+    "ctr": 0.04123,
+    "frequency": 3.15,
+    "cpm": 37.65,
+    "spend": 16881.18
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 418644,
+    "clicks": 16416,
+    "ctr": 0.03921,
+    "frequency": 3.67,
+    "cpm": 35.15,
+    "spend": 14714.52
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 389570,
+    "clicks": 14489,
+    "ctr": 0.03719,
+    "frequency": 4.19,
+    "cpm": 40.54,
+    "spend": 15793.51
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 174503,
+    "clicks": 6137,
+    "ctr": 0.03517,
+    "frequency": 4.72,
+    "cpm": 38.61,
+    "spend": 6737.23
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 231579,
+    "clicks": 7677,
+    "ctr": 0.03315,
+    "frequency": 5.24,
+    "cpm": 40.67,
+    "spend": 9417.89
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 329191,
+    "clicks": 10249,
+    "ctr": 0.03113,
+    "frequency": 5.76,
+    "cpm": 40.98,
+    "spend": 13490.75
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 404712,
+    "clicks": 11782,
+    "ctr": 0.02911,
+    "frequency": 6.28,
+    "cpm": 43.0,
+    "spend": 17402.23
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 182305,
+    "clicks": 4939,
+    "ctr": 0.02709,
+    "frequency": 6.81,
+    "cpm": 42.7,
+    "spend": 7783.6
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 166389,
+    "clicks": 4172,
+    "ctr": 0.02507,
+    "frequency": 7.33,
+    "cpm": 41.76,
+    "spend": 6948.2
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 296594,
+    "clicks": 6837,
+    "ctr": 0.02305,
+    "frequency": 7.85,
+    "cpm": 42.37,
+    "spend": 12566.55
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 333428,
+    "clicks": 7013,
+    "ctr": 0.02103,
+    "frequency": 8.38,
+    "cpm": 45.36,
+    "spend": 15124.09
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 306853,
+    "clicks": 5834,
+    "ctr": 0.01901,
+    "frequency": 8.9,
+    "cpm": 45.11,
+    "spend": 13843.27
+   }
+  ],
+  "palette": [
+   "#FB7185",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_008",
+  "channel_id": "ch_xhs",
+  "channel_name": "小红书聚光",
+  "title": "封面大字报-双12抄作业清单",
+  "format": "图文笔记 9图",
+  "fatigue_level": "warning",
+  "first_ctr": 0.05098,
+  "last_ctr": 0.03671,
+  "ctr_decay_pct": -27.99,
+  "avg_frequency_last3": 4.2,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 181280,
+    "clicks": 9242,
+    "ctr": 0.05098,
+    "frequency": 1.8,
+    "cpm": 30.28,
+    "spend": 5489.24
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 291138,
+    "clicks": 14523,
+    "ctr": 0.04988,
+    "frequency": 2.0,
+    "cpm": 32.55,
+    "spend": 9475.96
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 344872,
+    "clicks": 16825,
+    "ctr": 0.04879,
+    "frequency": 2.2,
+    "cpm": 29.49,
+    "spend": 10170.99
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 222294,
+    "clicks": 10600,
+    "ctr": 0.04769,
+    "frequency": 2.4,
+    "cpm": 30.27,
+    "spend": 6727.92
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 291669,
+    "clicks": 13589,
+    "ctr": 0.04659,
+    "frequency": 2.6,
+    "cpm": 33.58,
+    "spend": 9793.07
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 184297,
+    "clicks": 8384,
+    "ctr": 0.04549,
+    "frequency": 2.8,
+    "cpm": 32.77,
+    "spend": 6038.68
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 268929,
+    "clicks": 11938,
+    "ctr": 0.04439,
+    "frequency": 3.0,
+    "cpm": 32.93,
+    "spend": 8855.68
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 186036,
+    "clicks": 8054,
+    "ctr": 0.0433,
+    "frequency": 3.2,
+    "cpm": 32.76,
+    "spend": 6095.45
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 372246,
+    "clicks": 15708,
+    "ctr": 0.0422,
+    "frequency": 3.4,
+    "cpm": 36.4,
+    "spend": 13551.57
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 354076,
+    "clicks": 14552,
+    "ctr": 0.0411,
+    "frequency": 3.6,
+    "cpm": 36.37,
+    "spend": 12878.36
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 196729,
+    "clicks": 7869,
+    "ctr": 0.04,
+    "frequency": 3.8,
+    "cpm": 37.03,
+    "spend": 7284.14
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 361315,
+    "clicks": 14056,
+    "ctr": 0.0389,
+    "frequency": 4.0,
+    "cpm": 33.7,
+    "spend": 12177.04
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 219748,
+    "clicks": 8307,
+    "ctr": 0.03781,
+    "frequency": 4.2,
+    "cpm": 33.81,
+    "spend": 7430.53
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 303225,
+    "clicks": 11130,
+    "ctr": 0.03671,
+    "frequency": 4.4,
+    "cpm": 35.7,
+    "spend": 10824.91
+   }
+  ],
+  "palette": [
+   "#FB7185",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_009",
+  "channel_id": "ch_xhs",
+  "channel_name": "小红书聚光",
+  "title": "沉浸式开箱-桌面好物vlog",
+  "format": "竖屏视频 28s",
+  "fatigue_level": "healthy",
+  "first_ctr": 0.04737,
+  "last_ctr": 0.04736,
+  "ctr_decay_pct": -0.02,
+  "avg_frequency_last3": 1.95,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 396422,
+    "clicks": 18779,
+    "ctr": 0.04737,
+    "frequency": 1.4,
+    "cpm": 28.32,
+    "spend": 11226.92
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 272106,
+    "clicks": 13044,
+    "ctr": 0.04794,
+    "frequency": 1.45,
+    "cpm": 29.36,
+    "spend": 7988.85
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 228606,
+    "clicks": 10449,
+    "ctr": 0.04571,
+    "frequency": 1.49,
+    "cpm": 28.74,
+    "spend": 6570.33
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 367360,
+    "clicks": 17626,
+    "ctr": 0.04798,
+    "frequency": 1.54,
+    "cpm": 31.71,
+    "spend": 11647.92
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 238170,
+    "clicks": 11399,
+    "ctr": 0.04786,
+    "frequency": 1.58,
+    "cpm": 30.52,
+    "spend": 7268.06
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 241874,
+    "clicks": 11436,
+    "ctr": 0.04728,
+    "frequency": 1.63,
+    "cpm": 28.9,
+    "spend": 6989.81
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 227352,
+    "clicks": 10397,
+    "ctr": 0.04573,
+    "frequency": 1.68,
+    "cpm": 31.26,
+    "spend": 7107.81
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 203199,
+    "clicks": 9854,
+    "ctr": 0.0485,
+    "frequency": 1.72,
+    "cpm": 30.77,
+    "spend": 6252.14
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 315133,
+    "clicks": 14567,
+    "ctr": 0.04623,
+    "frequency": 1.77,
+    "cpm": 31.57,
+    "spend": 9947.32
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 201387,
+    "clicks": 9767,
+    "ctr": 0.0485,
+    "frequency": 1.82,
+    "cpm": 31.54,
+    "spend": 6352.63
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 179109,
+    "clicks": 8821,
+    "ctr": 0.04925,
+    "frequency": 1.86,
+    "cpm": 30.32,
+    "spend": 5431.23
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 204740,
+    "clicks": 10235,
+    "ctr": 0.04999,
+    "frequency": 1.91,
+    "cpm": 30.37,
+    "spend": 6218.04
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 180587,
+    "clicks": 8265,
+    "ctr": 0.04577,
+    "frequency": 1.95,
+    "cpm": 29.06,
+    "spend": 5247.53
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 259668,
+    "clicks": 12297,
+    "ctr": 0.04736,
+    "frequency": 2.0,
+    "cpm": 31.93,
+    "spend": 8290.98
+   }
+  ],
+  "palette": [
+   "#FB7185",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_010",
+  "channel_id": "ch_baidu",
+  "channel_name": "百度营销",
+  "title": "痛点三连问-字幕快剪",
+  "format": "横版视频 18s",
+  "fatigue_level": "fatigued",
+  "first_ctr": 0.05548,
+  "last_ctr": 0.0233,
+  "ctr_decay_pct": -58.0,
+  "avg_frequency_last3": 8.38,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 337891,
+    "clicks": 18744,
+    "ctr": 0.05548,
+    "frequency": 2.1,
+    "cpm": 33.58,
+    "spend": 11346.32
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 365809,
+    "clicks": 19387,
+    "ctr": 0.053,
+    "frequency": 2.62,
+    "cpm": 36.16,
+    "spend": 13227.76
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 225301,
+    "clicks": 11383,
+    "ctr": 0.05053,
+    "frequency": 3.15,
+    "cpm": 37.85,
+    "spend": 8528.34
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 442884,
+    "clicks": 21280,
+    "ctr": 0.04805,
+    "frequency": 3.67,
+    "cpm": 34.5,
+    "spend": 15279.65
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 377818,
+    "clicks": 17219,
+    "ctr": 0.04558,
+    "frequency": 4.19,
+    "cpm": 37.41,
+    "spend": 14134.51
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 406970,
+    "clicks": 17540,
+    "ctr": 0.0431,
+    "frequency": 4.72,
+    "cpm": 41.82,
+    "spend": 17019.76
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 219592,
+    "clicks": 8920,
+    "ctr": 0.04063,
+    "frequency": 5.24,
+    "cpm": 40.94,
+    "spend": 8990.81
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 237494,
+    "clicks": 9060,
+    "ctr": 0.03815,
+    "frequency": 5.76,
+    "cpm": 43.85,
+    "spend": 10414.2
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 327766,
+    "clicks": 11693,
+    "ctr": 0.03567,
+    "frequency": 6.28,
+    "cpm": 38.56,
+    "spend": 12638.17
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 380309,
+    "clicks": 12626,
+    "ctr": 0.0332,
+    "frequency": 6.81,
+    "cpm": 44.13,
+    "spend": 16782.09
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 373563,
+    "clicks": 11477,
+    "ctr": 0.03072,
+    "frequency": 7.33,
+    "cpm": 45.43,
+    "spend": 16969.16
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 252604,
+    "clicks": 7135,
+    "ctr": 0.02825,
+    "frequency": 7.85,
+    "cpm": 47.32,
+    "spend": 11954.36
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 206867,
+    "clicks": 5331,
+    "ctr": 0.02577,
+    "frequency": 8.38,
+    "cpm": 44.29,
+    "spend": 9162.84
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 221964,
+    "clicks": 5171,
+    "ctr": 0.0233,
+    "frequency": 8.9,
+    "cpm": 43.65,
+    "spend": 9687.71
+   }
+  ],
+  "palette": [
+   "#60A5FA",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_011",
+  "channel_id": "ch_baidu",
+  "channel_name": "百度营销",
+  "title": "搜索大图-免费领备考资料",
+  "format": "信息流大图",
+  "fatigue_level": "warning",
+  "first_ctr": 0.04976,
+  "last_ctr": 0.03583,
+  "ctr_decay_pct": -27.99,
+  "avg_frequency_last3": 4.2,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 222198,
+    "clicks": 11057,
+    "ctr": 0.04976,
+    "frequency": 1.8,
+    "cpm": 28.4,
+    "spend": 6309.7
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 349838,
+    "clicks": 17034,
+    "ctr": 0.04869,
+    "frequency": 2.0,
+    "cpm": 28.7,
+    "spend": 10040.0
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 317356,
+    "clicks": 15112,
+    "ctr": 0.04762,
+    "frequency": 2.2,
+    "cpm": 29.99,
+    "spend": 9516.58
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 369015,
+    "clicks": 17176,
+    "ctr": 0.04655,
+    "frequency": 2.4,
+    "cpm": 32.58,
+    "spend": 12023.96
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 358008,
+    "clicks": 16280,
+    "ctr": 0.04548,
+    "frequency": 2.6,
+    "cpm": 31.74,
+    "spend": 11362.4
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 366314,
+    "clicks": 16265,
+    "ctr": 0.0444,
+    "frequency": 2.8,
+    "cpm": 35.15,
+    "spend": 12875.85
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 266264,
+    "clicks": 11537,
+    "ctr": 0.04333,
+    "frequency": 3.0,
+    "cpm": 34.47,
+    "spend": 9177.16
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 205179,
+    "clicks": 8670,
+    "ctr": 0.04226,
+    "frequency": 3.2,
+    "cpm": 34.51,
+    "spend": 7080.22
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 283716,
+    "clicks": 11685,
+    "ctr": 0.04119,
+    "frequency": 3.4,
+    "cpm": 32.88,
+    "spend": 9328.71
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 194462,
+    "clicks": 7801,
+    "ctr": 0.04012,
+    "frequency": 3.6,
+    "cpm": 32.63,
+    "spend": 6345.97
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 194300,
+    "clicks": 7586,
+    "ctr": 0.03904,
+    "frequency": 3.8,
+    "cpm": 34.34,
+    "spend": 6671.57
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 193159,
+    "clicks": 7334,
+    "ctr": 0.03797,
+    "frequency": 4.0,
+    "cpm": 38.7,
+    "spend": 7475.16
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 276508,
+    "clicks": 10203,
+    "ctr": 0.0369,
+    "frequency": 4.2,
+    "cpm": 33.89,
+    "spend": 9370.64
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 375032,
+    "clicks": 13437,
+    "ctr": 0.03583,
+    "frequency": 4.4,
+    "cpm": 36.79,
+    "spend": 13798.77
+   }
+  ],
+  "palette": [
+   "#60A5FA",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_012",
+  "channel_id": "ch_baidu",
+  "channel_name": "百度营销",
+  "title": "品牌专区-官方授权旗舰",
+  "format": "品牌专区组件",
+  "fatigue_level": "healthy",
+  "first_ctr": 0.06912,
+  "last_ctr": 0.06502,
+  "ctr_decay_pct": -5.93,
+  "avg_frequency_last3": 1.95,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 380035,
+    "clicks": 26268,
+    "ctr": 0.06912,
+    "frequency": 1.4,
+    "cpm": 29.06,
+    "spend": 11042.16
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 439550,
+    "clicks": 28077,
+    "ctr": 0.06388,
+    "frequency": 1.45,
+    "cpm": 29.28,
+    "spend": 12870.83
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 445042,
+    "clicks": 31113,
+    "ctr": 0.06991,
+    "frequency": 1.49,
+    "cpm": 30.41,
+    "spend": 13534.58
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 346968,
+    "clicks": 22491,
+    "ctr": 0.06482,
+    "frequency": 1.54,
+    "cpm": 30.34,
+    "spend": 10528.28
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 357700,
+    "clicks": 22985,
+    "ctr": 0.06426,
+    "frequency": 1.58,
+    "cpm": 29.54,
+    "spend": 10567.05
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 263837,
+    "clicks": 16967,
+    "ctr": 0.06431,
+    "frequency": 1.63,
+    "cpm": 29.5,
+    "spend": 7781.88
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 237635,
+    "clicks": 15824,
+    "ctr": 0.06659,
+    "frequency": 1.68,
+    "cpm": 28.17,
+    "spend": 6694.99
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 269185,
+    "clicks": 17379,
+    "ctr": 0.06456,
+    "frequency": 1.72,
+    "cpm": 32.39,
+    "spend": 8719.62
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 413417,
+    "clicks": 26802,
+    "ctr": 0.06483,
+    "frequency": 1.77,
+    "cpm": 32.17,
+    "spend": 13299.79
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 317488,
+    "clicks": 22079,
+    "ctr": 0.06955,
+    "frequency": 1.82,
+    "cpm": 32.54,
+    "spend": 10330.05
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 284164,
+    "clicks": 19009,
+    "ctr": 0.0669,
+    "frequency": 1.86,
+    "cpm": 30.6,
+    "spend": 8694.43
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 266728,
+    "clicks": 18238,
+    "ctr": 0.06838,
+    "frequency": 1.91,
+    "cpm": 30.39,
+    "spend": 8105.12
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 385607,
+    "clicks": 26871,
+    "ctr": 0.06969,
+    "frequency": 1.95,
+    "cpm": 33.05,
+    "spend": 12743.71
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 327753,
+    "clicks": 21311,
+    "ctr": 0.06502,
+    "frequency": 2.0,
+    "cpm": 32.57,
+    "spend": 10675.79
+   }
+  ],
+  "palette": [
+   "#60A5FA",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_013",
+  "channel_id": "ch_kuaishou",
+  "channel_name": "快手磁力",
+  "title": "老铁专享价-直播间连麦",
+  "format": "竖屏短视频 16s",
+  "fatigue_level": "fatigued",
+  "first_ctr": 0.04195,
+  "last_ctr": 0.01762,
+  "ctr_decay_pct": -58.0,
+  "avg_frequency_last3": 8.38,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 324882,
+    "clicks": 13630,
+    "ctr": 0.04195,
+    "frequency": 2.1,
+    "cpm": 33.7,
+    "spend": 10946.98
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 252539,
+    "clicks": 10122,
+    "ctr": 0.04008,
+    "frequency": 2.62,
+    "cpm": 34.85,
+    "spend": 8800.68
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 445467,
+    "clicks": 17021,
+    "ctr": 0.03821,
+    "frequency": 3.15,
+    "cpm": 34.81,
+    "spend": 15504.54
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 281907,
+    "clicks": 10244,
+    "ctr": 0.03634,
+    "frequency": 3.67,
+    "cpm": 36.57,
+    "spend": 10309.98
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 247781,
+    "clicks": 8540,
+    "ctr": 0.03447,
+    "frequency": 4.19,
+    "cpm": 36.03,
+    "spend": 8928.44
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 198461,
+    "clicks": 6468,
+    "ctr": 0.0326,
+    "frequency": 4.72,
+    "cpm": 41.85,
+    "spend": 8305.5
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 207445,
+    "clicks": 6373,
+    "ctr": 0.03072,
+    "frequency": 5.24,
+    "cpm": 41.79,
+    "spend": 8669.36
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 302244,
+    "clicks": 8720,
+    "ctr": 0.02885,
+    "frequency": 5.76,
+    "cpm": 39.59,
+    "spend": 11964.36
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 399237,
+    "clicks": 10771,
+    "ctr": 0.02698,
+    "frequency": 6.28,
+    "cpm": 39.65,
+    "spend": 15828.4
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 193822,
+    "clicks": 4866,
+    "ctr": 0.02511,
+    "frequency": 6.81,
+    "cpm": 41.26,
+    "spend": 7996.8
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 326840,
+    "clicks": 7594,
+    "ctr": 0.02324,
+    "frequency": 7.33,
+    "cpm": 47.22,
+    "spend": 15434.64
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 312429,
+    "clicks": 6674,
+    "ctr": 0.02136,
+    "frequency": 7.85,
+    "cpm": 42.27,
+    "spend": 13205.88
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 337074,
+    "clicks": 6570,
+    "ctr": 0.01949,
+    "frequency": 8.38,
+    "cpm": 48.72,
+    "spend": 16422.7
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 330925,
+    "clicks": 5831,
+    "ctr": 0.01762,
+    "frequency": 8.9,
+    "cpm": 50.88,
+    "spend": 16837.61
+   }
+  ],
+  "palette": [
+   "#FBBF24",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_014",
+  "channel_id": "ch_kuaishou",
+  "channel_name": "快手磁力",
+  "title": "工厂源头直发-场景实拍",
+  "format": "竖屏短视频 20s",
+  "fatigue_level": "warning",
+  "first_ctr": 0.03325,
+  "last_ctr": 0.02394,
+  "ctr_decay_pct": -28.0,
+  "avg_frequency_last3": 4.2,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 217653,
+    "clicks": 7237,
+    "ctr": 0.03325,
+    "frequency": 1.8,
+    "cpm": 32.06,
+    "spend": 6978.77
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 206992,
+    "clicks": 6734,
+    "ctr": 0.03254,
+    "frequency": 2.0,
+    "cpm": 30.51,
+    "spend": 6315.07
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 256598,
+    "clicks": 8164,
+    "ctr": 0.03182,
+    "frequency": 2.2,
+    "cpm": 32.76,
+    "spend": 8406.56
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 202944,
+    "clicks": 6312,
+    "ctr": 0.0311,
+    "frequency": 2.4,
+    "cpm": 31.73,
+    "spend": 6438.42
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 328234,
+    "clicks": 9974,
+    "ctr": 0.03039,
+    "frequency": 2.6,
+    "cpm": 34.81,
+    "spend": 11425.82
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 217518,
+    "clicks": 6454,
+    "ctr": 0.02967,
+    "frequency": 2.8,
+    "cpm": 31.15,
+    "spend": 6775.88
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 211891,
+    "clicks": 6135,
+    "ctr": 0.02896,
+    "frequency": 3.0,
+    "cpm": 32.67,
+    "spend": 6923.27
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 367952,
+    "clicks": 10390,
+    "ctr": 0.02824,
+    "frequency": 3.2,
+    "cpm": 32.01,
+    "spend": 11776.92
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 383247,
+    "clicks": 10548,
+    "ctr": 0.02752,
+    "frequency": 3.4,
+    "cpm": 35.73,
+    "spend": 13693.39
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 184600,
+    "clicks": 4948,
+    "ctr": 0.02681,
+    "frequency": 3.6,
+    "cpm": 35.03,
+    "spend": 6466.88
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 200585,
+    "clicks": 5233,
+    "ctr": 0.02609,
+    "frequency": 3.8,
+    "cpm": 35.22,
+    "spend": 7064.72
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 211003,
+    "clicks": 5354,
+    "ctr": 0.02537,
+    "frequency": 4.0,
+    "cpm": 34.37,
+    "spend": 7252.66
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 161598,
+    "clicks": 3984,
+    "ctr": 0.02466,
+    "frequency": 4.2,
+    "cpm": 38.44,
+    "spend": 6211.6
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 153908,
+    "clicks": 3684,
+    "ctr": 0.02394,
+    "frequency": 4.4,
+    "cpm": 38.67,
+    "spend": 5951.9
+   }
+  ],
+  "palette": [
+   "#FBBF24",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_015",
+  "channel_id": "ch_kuaishou",
+  "channel_name": "快手磁力",
+  "title": "主播信任背书-售后承诺",
+  "format": "竖屏口播 25s",
+  "fatigue_level": "healthy",
+  "first_ctr": 0.03403,
+  "last_ctr": 0.0341,
+  "ctr_decay_pct": 0.21,
+  "avg_frequency_last3": 1.95,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 201436,
+    "clicks": 6855,
+    "ctr": 0.03403,
+    "frequency": 1.4,
+    "cpm": 30.84,
+    "spend": 6212.41
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 187217,
+    "clicks": 6168,
+    "ctr": 0.03295,
+    "frequency": 1.45,
+    "cpm": 30.37,
+    "spend": 5685.58
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 379110,
+    "clicks": 13324,
+    "ctr": 0.03515,
+    "frequency": 1.49,
+    "cpm": 28.05,
+    "spend": 10632.22
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 279801,
+    "clicks": 9690,
+    "ctr": 0.03463,
+    "frequency": 1.54,
+    "cpm": 29.58,
+    "spend": 8277.0
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 395341,
+    "clicks": 13704,
+    "ctr": 0.03466,
+    "frequency": 1.58,
+    "cpm": 27.59,
+    "spend": 10906.05
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 252349,
+    "clicks": 8527,
+    "ctr": 0.03379,
+    "frequency": 1.63,
+    "cpm": 28.12,
+    "spend": 7096.44
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 312652,
+    "clicks": 10574,
+    "ctr": 0.03382,
+    "frequency": 1.68,
+    "cpm": 32.34,
+    "spend": 10111.55
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 314468,
+    "clicks": 11204,
+    "ctr": 0.03563,
+    "frequency": 1.72,
+    "cpm": 29.99,
+    "spend": 9429.6
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 386047,
+    "clicks": 12758,
+    "ctr": 0.03305,
+    "frequency": 1.77,
+    "cpm": 30.93,
+    "spend": 11942.16
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 353364,
+    "clicks": 12078,
+    "ctr": 0.03418,
+    "frequency": 1.82,
+    "cpm": 31.47,
+    "spend": 11120.73
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 380598,
+    "clicks": 12890,
+    "ctr": 0.03387,
+    "frequency": 1.86,
+    "cpm": 29.9,
+    "spend": 11378.41
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 385482,
+    "clicks": 13049,
+    "ctr": 0.03385,
+    "frequency": 1.91,
+    "cpm": 32.84,
+    "spend": 12657.93
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 173062,
+    "clicks": 6223,
+    "ctr": 0.03596,
+    "frequency": 1.95,
+    "cpm": 29.63,
+    "spend": 5128.39
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 181072,
+    "clicks": 6173,
+    "ctr": 0.0341,
+    "frequency": 2.0,
+    "cpm": 29.85,
+    "spend": 5405.51
+   }
+  ],
+  "palette": [
+   "#FBBF24",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_016",
+  "channel_id": "ch_bilibili",
+  "channel_name": "B站花火",
+  "title": "弹幕贴片高频硬广-片尾催单",
+  "format": "弹幕贴片 8s",
+  "fatigue_level": "fatigued",
+  "first_ctr": 0.03606,
+  "last_ctr": 0.01515,
+  "ctr_decay_pct": -57.99,
+  "avg_frequency_last3": 8.38,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 442768,
+    "clicks": 15967,
+    "ctr": 0.03606,
+    "frequency": 2.1,
+    "cpm": 30.86,
+    "spend": 13662.94
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 232815,
+    "clicks": 8021,
+    "ctr": 0.03445,
+    "frequency": 2.62,
+    "cpm": 34.67,
+    "spend": 8070.86
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 239170,
+    "clicks": 7855,
+    "ctr": 0.03285,
+    "frequency": 3.15,
+    "cpm": 37.08,
+    "spend": 8868.09
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 389539,
+    "clicks": 12167,
+    "ctr": 0.03124,
+    "frequency": 3.67,
+    "cpm": 33.57,
+    "spend": 13077.46
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 290720,
+    "clicks": 8613,
+    "ctr": 0.02963,
+    "frequency": 4.19,
+    "cpm": 38.12,
+    "spend": 11083.68
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 183181,
+    "clicks": 5132,
+    "ctr": 0.02802,
+    "frequency": 4.72,
+    "cpm": 38.95,
+    "spend": 7135.52
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 218010,
+    "clicks": 5757,
+    "ctr": 0.02641,
+    "frequency": 5.24,
+    "cpm": 42.3,
+    "spend": 9222.55
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 250739,
+    "clicks": 6218,
+    "ctr": 0.0248,
+    "frequency": 5.76,
+    "cpm": 41.02,
+    "spend": 10284.96
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 298887,
+    "clicks": 6931,
+    "ctr": 0.02319,
+    "frequency": 6.28,
+    "cpm": 41.72,
+    "spend": 12468.8
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 408209,
+    "clicks": 8810,
+    "ctr": 0.02158,
+    "frequency": 6.81,
+    "cpm": 39.59,
+    "spend": 16160.98
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 312590,
+    "clicks": 6243,
+    "ctr": 0.01997,
+    "frequency": 7.33,
+    "cpm": 44.35,
+    "spend": 13863.13
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 306433,
+    "clicks": 5627,
+    "ctr": 0.01836,
+    "frequency": 7.85,
+    "cpm": 46.19,
+    "spend": 14154.46
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 261780,
+    "clicks": 4386,
+    "ctr": 0.01676,
+    "frequency": 8.38,
+    "cpm": 47.2,
+    "spend": 12356.89
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 189258,
+    "clicks": 2866,
+    "ctr": 0.01515,
+    "frequency": 8.9,
+    "cpm": 50.04,
+    "spend": 9470.67
+   }
+  ],
+  "palette": [
+   "#A78BFA",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_017",
+  "channel_id": "ch_bilibili",
+  "channel_name": "B站花火",
+  "title": "弹幕互动贴片-评论区蓝链",
+  "format": "弹幕贴片 8s",
+  "fatigue_level": "warning",
+  "first_ctr": 0.03523,
+  "last_ctr": 0.02537,
+  "ctr_decay_pct": -27.99,
+  "avg_frequency_last3": 4.2,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 264397,
+    "clicks": 9314,
+    "ctr": 0.03523,
+    "frequency": 1.8,
+    "cpm": 32.95,
+    "spend": 8711.84
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 222088,
+    "clicks": 7655,
+    "ctr": 0.03447,
+    "frequency": 2.0,
+    "cpm": 31.94,
+    "spend": 7094.32
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 371937,
+    "clicks": 12539,
+    "ctr": 0.03371,
+    "frequency": 2.2,
+    "cpm": 32.64,
+    "spend": 12138.46
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 250874,
+    "clicks": 8267,
+    "ctr": 0.03295,
+    "frequency": 2.4,
+    "cpm": 34.36,
+    "spend": 8618.96
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 364973,
+    "clicks": 11750,
+    "ctr": 0.0322,
+    "frequency": 2.6,
+    "cpm": 31.94,
+    "spend": 11658.59
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 242138,
+    "clicks": 7611,
+    "ctr": 0.03144,
+    "frequency": 2.8,
+    "cpm": 34.8,
+    "spend": 8425.63
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 418042,
+    "clicks": 12824,
+    "ctr": 0.03068,
+    "frequency": 3.0,
+    "cpm": 35.15,
+    "spend": 14693.58
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 316922,
+    "clicks": 9481,
+    "ctr": 0.02992,
+    "frequency": 3.2,
+    "cpm": 36.78,
+    "spend": 11657.43
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 289484,
+    "clicks": 8441,
+    "ctr": 0.02916,
+    "frequency": 3.4,
+    "cpm": 35.66,
+    "spend": 10323.04
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 327020,
+    "clicks": 9287,
+    "ctr": 0.0284,
+    "frequency": 3.6,
+    "cpm": 37.67,
+    "spend": 12317.67
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 275881,
+    "clicks": 7625,
+    "ctr": 0.02764,
+    "frequency": 3.8,
+    "cpm": 33.77,
+    "spend": 9316.19
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 293234,
+    "clicks": 7883,
+    "ctr": 0.02688,
+    "frequency": 4.0,
+    "cpm": 33.97,
+    "spend": 9960.25
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 340144,
+    "clicks": 8886,
+    "ctr": 0.02612,
+    "frequency": 4.2,
+    "cpm": 39.18,
+    "spend": 13327.68
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 205765,
+    "clicks": 5219,
+    "ctr": 0.02537,
+    "frequency": 4.4,
+    "cpm": 37.98,
+    "spend": 7815.44
+   }
+  ],
+  "palette": [
+   "#A78BFA",
+   "#0F172A"
+  ]
+ },
+ {
+  "creative_id": "cr_018",
+  "channel_id": "ch_bilibili",
+  "channel_name": "B站花火",
+  "title": "UP主定制片头-梗点植入",
+  "format": "中视频植入 60s",
+  "fatigue_level": "healthy",
+  "first_ctr": 0.03322,
+  "last_ctr": 0.03114,
+  "ctr_decay_pct": -6.26,
+  "avg_frequency_last3": 1.95,
+  "daily": [
+   {
+    "date": "2026-12-03",
+    "impressions": 293262,
+    "clicks": 9741,
+    "ctr": 0.03322,
+    "frequency": 1.4,
+    "cpm": 27.48,
+    "spend": 8058.44
+   },
+   {
+    "date": "2026-12-04",
+    "impressions": 327348,
+    "clicks": 10504,
+    "ctr": 0.03209,
+    "frequency": 1.45,
+    "cpm": 30.59,
+    "spend": 10012.3
+   },
+   {
+    "date": "2026-12-05",
+    "impressions": 266898,
+    "clicks": 8497,
+    "ctr": 0.03184,
+    "frequency": 1.49,
+    "cpm": 27.71,
+    "spend": 7396.41
+   },
+   {
+    "date": "2026-12-06",
+    "impressions": 352898,
+    "clicks": 11792,
+    "ctr": 0.03342,
+    "frequency": 1.54,
+    "cpm": 29.11,
+    "spend": 10273.64
+   },
+   {
+    "date": "2026-12-07",
+    "impressions": 266945,
+    "clicks": 8224,
+    "ctr": 0.03081,
+    "frequency": 1.58,
+    "cpm": 31.57,
+    "spend": 8428.55
+   },
+   {
+    "date": "2026-12-08",
+    "impressions": 226609,
+    "clicks": 7393,
+    "ctr": 0.03263,
+    "frequency": 1.63,
+    "cpm": 28.29,
+    "spend": 6410.93
+   },
+   {
+    "date": "2026-12-09",
+    "impressions": 318194,
+    "clicks": 9805,
+    "ctr": 0.03082,
+    "frequency": 1.68,
+    "cpm": 30.06,
+    "spend": 9563.78
+   },
+   {
+    "date": "2026-12-10",
+    "impressions": 200997,
+    "clicks": 6479,
+    "ctr": 0.03224,
+    "frequency": 1.72,
+    "cpm": 31.18,
+    "spend": 6266.13
+   },
+   {
+    "date": "2026-12-11",
+    "impressions": 187154,
+    "clicks": 6012,
+    "ctr": 0.03213,
+    "frequency": 1.77,
+    "cpm": 27.8,
+    "spend": 5202.47
+   },
+   {
+    "date": "2026-12-12",
+    "impressions": 390241,
+    "clicks": 13166,
+    "ctr": 0.03374,
+    "frequency": 1.82,
+    "cpm": 27.93,
+    "spend": 10900.63
+   },
+   {
+    "date": "2026-12-13",
+    "impressions": 180537,
+    "clicks": 5648,
+    "ctr": 0.03129,
+    "frequency": 1.86,
+    "cpm": 30.01,
+    "spend": 5418.04
+   },
+   {
+    "date": "2026-12-14",
+    "impressions": 178639,
+    "clicks": 6002,
+    "ctr": 0.0336,
+    "frequency": 1.91,
+    "cpm": 30.45,
+    "spend": 5439.3
+   },
+   {
+    "date": "2026-12-15",
+    "impressions": 368372,
+    "clicks": 11406,
+    "ctr": 0.03096,
+    "frequency": 1.95,
+    "cpm": 28.16,
+    "spend": 10374.88
+   },
+   {
+    "date": "2026-12-16",
+    "impressions": 159662,
+    "clicks": 4972,
+    "ctr": 0.03114,
+    "frequency": 2.0,
+    "cpm": 31.15,
+    "spend": 4973.45
+   }
+  ],
+  "palette": [
+   "#A78BFA",
+   "#0F172A"
+  ]
+ }
+]

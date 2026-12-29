@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070B14"/><stop offset="1" stop-color="#0C1526"/></linearGradient>
+  <linearGradient id="prism" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#FB7185"/></linearGradient>
+</defs>
+<rect width="1920" height="1200" fill="url(#bg)"/>
+<text x="48" y="62" font-size="32" fill="#F8FAFC" font-weight="700">PrismBid 棱镜投放 · 设计蓝图 V2（原创矢量参考稿 / 1920×1200）</text>
+<text x="48" y="98" font-size="20" fill="#94A3B8" font-weight="400">深色高密度 BI 驾驶舱 · 主题色 #22D3EE / #A78BFA / #FB7185 · 12 栏网格 · 零外部依赖</text>
+<rect x="40" y="120" width="1840" height="88" rx="14" fill="#0E1728" stroke="#1E2D46" stroke-width="2"/>
+<polygon points="72,150 56,180 88,180" fill="none" stroke="#22D3EE" stroke-width="3"/>
+<path d="M88,166 L140,152 M88,170 L140,166 M88,174 L140,180" stroke="url(#prism)" stroke-width="3"/>
+<text x="158" y="166" font-size="26" fill="#F8FAFC" font-weight="700">PrismBid 棱镜投放</text>
+<text x="158" y="194" font-size="16" fill="#64748B" font-weight="400">全域归因决策中枢</text>
+<rect x="460" y="142" width="164" height="44" rx="10" fill="#132A3D" stroke="#22D3EE" stroke-width="2"/>
+<text x="484" y="171" font-size="19" fill="#22D3EE" font-weight="600">总览驾驶舱</text>
+<rect x="640" y="142" width="164" height="44" rx="10" fill="#111C30" stroke="#1E2D46" stroke-width="2"/>
+<text x="664" y="171" font-size="19" fill="#94A3B8" font-weight="600">多触点归因</text>
+<rect x="820" y="142" width="164" height="44" rx="10" fill="#111C30" stroke="#1E2D46" stroke-width="2"/>
+<text x="844" y="171" font-size="19" fill="#94A3B8" font-weight="600">预算调度沙盘</text>
+<rect x="1000" y="142" width="164" height="44" rx="10" fill="#111C30" stroke="#1E2D46" stroke-width="2"/>
+<text x="1024" y="171" font-size="19" fill="#94A3B8" font-weight="600">素材疲劳雷达</text>
+<rect x="1210" y="142" width="155" height="44" rx="8" fill="#0B1322" stroke="#253854" stroke-width="2"/>
+<text x="1222" y="170" font-size="14" fill="#CBD5E1" font-weight="400">近7天 | 近14天 | 近30天</text>
+<rect x="1375" y="142" width="155" height="44" rx="8" fill="#0B1322" stroke="#253854" stroke-width="2"/>
+<text x="1387" y="170" font-size="14" fill="#CBD5E1" font-weight="400">渠道多选 Chips ×6</text>
+<rect x="1540" y="142" width="155" height="44" rx="8" fill="#0B1322" stroke="#253854" stroke-width="2"/>
+<text x="1552" y="170" font-size="14" fill="#CBD5E1" font-weight="400">搜索计划/素材</text>
+<rect x="1705" y="142" width="155" height="44" rx="8" fill="#0B1322" stroke="#253854" stroke-width="2"/>
+<text x="1717" y="170" font-size="14" fill="#CBD5E1" font-weight="400">归因模型 ▾</text>
+<rect x="40" y="228" width="448" height="132" rx="14" fill="#0F1A2E" stroke="#1E2D46" stroke-width="2"/>
+<rect x="40" y="228" width="5" height="132" rx="0" fill="#22D3EE" stroke="#22D3EE" stroke-width="2"/>
+<text x="64" y="264" font-size="20" fill="#94A3B8" font-weight="400">总广告消耗</text>
+<text x="64" y="314" font-size="40" fill="#F8FAFC" font-weight="700">¥1,712,480</text>
+<text x="320" y="314" font-size="18" fill="#22D3EE" font-weight="600">+8.4% 环比</text>
+<polyline points="64,344 110,338 155,342 200,330 245,334 290,326 335,330" fill="none" stroke="#22D3EE" stroke-width="3" opacity="0.7"/>
+<rect x="508" y="228" width="448" height="132" rx="14" fill="#0F1A2E" stroke="#1E2D46" stroke-width="2"/>
+<rect x="508" y="228" width="5" height="132" rx="0" fill="#A78BFA" stroke="#A78BFA" stroke-width="2"/>
+<text x="532" y="264" font-size="20" fill="#94A3B8" font-weight="400">归因收入 (模型)</text>
+<text x="532" y="314" font-size="40" fill="#F8FAFC" font-weight="700">¥4,312,900</text>
+<text x="788" y="314" font-size="18" fill="#A78BFA" font-weight="600">去重口径</text>
+<polyline points="532,344 578,338 623,342 668,330 713,334 758,326 803,330" fill="none" stroke="#A78BFA" stroke-width="3" opacity="0.7"/>
+<rect x="976" y="228" width="448" height="132" rx="14" fill="#0F1A2E" stroke="#1E2D46" stroke-width="2"/>
+<rect x="976" y="228" width="5" height="132" rx="0" fill="#34D399" stroke="#34D399" stroke-width="2"/>
+<text x="1000" y="264" font-size="20" fill="#94A3B8" font-weight="400">归因 ROAS</text>
+<text x="1000" y="314" font-size="40" fill="#F8FAFC" font-weight="700">2.52</text>
+<text x="1256" y="314" font-size="18" fill="#34D399" font-weight="600">vs 平台 3.18</text>
+<polyline points="1000,344 1046,338 1091,342 1136,330 1181,334 1226,326 1271,330" fill="none" stroke="#34D399" stroke-width="3" opacity="0.7"/>
+<rect x="1444" y="228" width="448" height="132" rx="14" fill="#0F1A2E" stroke="#1E2D46" stroke-width="2"/>
+<rect x="1444" y="228" width="5" height="132" rx="0" fill="#FB7185" stroke="#FB7185" stroke-width="2"/>
+<text x="1468" y="264" font-size="20" fill="#94A3B8" font-weight="400">去重转化数</text>
+<text x="1468" y="314" font-size="40" fill="#F8FAFC" font-weight="700">11,840</text>
+<text x="1724" y="314" font-size="18" fill="#FB7185" font-weight="600">CPA ¥144.6</text>
+<polyline points="1468,344 1514,338 1559,342 1604,330 1649,334 1694,326 1739,330" fill="none" stroke="#FB7185" stroke-width="3" opacity="0.7"/>
+<rect x="40" y="380" width="1130" height="420" rx="14" fill="#101B2E" stroke="#1E2D46" stroke-width="2"/>
+<text x="68" y="422" font-size="22" fill="#E2E8F0" font-weight="600">消耗与归因收入双轴趋势（支持 消耗/ROAS/曝光 指标切换 · 日/周粒度 · Hover 十字准星）</text>
+<line x1="80" y1="470" x2="1130" y2="470" stroke="#1B2A42" stroke-dasharray="4 6"/>
+<line x1="80" y1="538" x2="1130" y2="538" stroke="#1B2A42" stroke-dasharray="4 6"/>
+<line x1="80" y1="606" x2="1130" y2="606" stroke="#1B2A42" stroke-dasharray="4 6"/>
+<line x1="80" y1="674" x2="1130" y2="674" stroke="#1B2A42" stroke-dasharray="4 6"/>
+<line x1="80" y1="742" x2="1130" y2="742" stroke="#1B2A42" stroke-dasharray="4 6"/>
+<rect x="95" y="700" width="20" height="60" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="129" y="662" width="20" height="98" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="163" y="694" width="20" height="66" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="197" y="655" width="20" height="105" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="231" y="687" width="20" height="73" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="265" y="649" width="20" height="111" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="299" y="681" width="20" height="79" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="333" y="643" width="20" height="117" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="367" y="674" width="20" height="86" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="401" y="636" width="20" height="124" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="435" y="668" width="20" height="92" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="469" y="630" width="20" height="130" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="503" y="662" width="20" height="98" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="537" y="623" width="20" height="137" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="571" y="655" width="20" height="105" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="605" y="617" width="20" height="143" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="639" y="649" width="20" height="111" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="673" y="611" width="20" height="149" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="707" y="642" width="20" height="118" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="741" y="674" width="20" height="86" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="775" y="636" width="20" height="124" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="809" y="668" width="20" height="92" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="843" y="630" width="20" height="130" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="877" y="661" width="20" height="99" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="911" y="623" width="20" height="137" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="945" y="655" width="20" height="105" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="979" y="617" width="20" height="143" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="1013" y="649" width="20" height="111" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="1047" y="610" width="20" height="150" rx="3" fill="#22D3EE" opacity="0.35"/>
+<rect x="1081" y="642" width="20" height="118" rx="3" fill="#22D3EE" opacity="0.35"/>
+<polyline points="105,576 139,503 173,564 207,491 241,552 275,479 309,540 343,467 377,527 411,455 445,515 479,443 513,503 547,430 581,491 615,418 649,479 683,406 717,467 751,527 785,454 819,515 853,442 887,503 921,430 955,490 989,418 1023,478 1057,406 1091,466" fill="none" stroke="#A78BFA" stroke-width="4"/>
+<rect x="1190" y="380" width="690" height="420" rx="14" fill="#101B2E" stroke="#1E2D46" stroke-width="2"/>
+<text x="1218" y="422" font-size="22" fill="#E2E8F0" font-weight="600">渠道归因收入份额 vs 消耗份额</text>
+<circle cx="1370" cy="590" r="118" fill="none" stroke="#162338" stroke-width="34"/>
+<path d="M1370.0,472.0 A118,118 0 1,1 1482.2,626.5" fill="none" stroke="#22D3EE" stroke-width="30"/>
+<path d="M1482.2,626.5 A118,118 0 1,1 1370.0,708.0" fill="none" stroke="#34D399" stroke-width="30"/>
+<path d="M1370.0,708.0 A118,118 0 1,1 1257.8,626.5" fill="none" stroke="#FB7185" stroke-width="30"/>
+<path d="M1257.8,626.5 A118,118 0 1,1 1266.6,533.2" fill="none" stroke="#60A5FA" stroke-width="30"/>
+<path d="M1266.6,533.2 A118,118 0 1,1 1319.8,483.2" fill="none" stroke="#FBBF24" stroke-width="30"/>
+<path d="M1319.8,483.2 A118,118 0 1,1 1370.0,472.0" fill="none" stroke="#A78BFA" stroke-width="30"/>
+<rect x="1530" y="477" width="16" height="16" rx="4" fill="#22D3EE"/>
+<text x="1558" y="492" font-size="19" fill="#CBD5E1" font-weight="400">巨量引擎 30.2%</text>
+<rect x="1530" y="517" width="16" height="16" rx="4" fill="#34D399"/>
+<text x="1558" y="532" font-size="19" fill="#CBD5E1" font-weight="400">腾讯广告 20.4%</text>
+<rect x="1530" y="557" width="16" height="16" rx="4" fill="#FB7185"/>
+<text x="1558" y="572" font-size="19" fill="#CBD5E1" font-weight="400">小红书 19.8%</text>
+<rect x="1530" y="597" width="16" height="16" rx="4" fill="#60A5FA"/>
+<text x="1558" y="612" font-size="19" fill="#CBD5E1" font-weight="400">百度营销 13.1%</text>
+<rect x="1530" y="637" width="16" height="16" rx="4" fill="#FBBF24"/>
+<text x="1558" y="652" font-size="19" fill="#CBD5E1" font-weight="400">快手磁力 9.6%</text>
+<rect x="1530" y="677" width="16" height="16" rx="4" fill="#A78BFA"/>
+<text x="1558" y="692" font-size="19" fill="#CBD5E1" font-weight="400">B站花火 6.9%</text>
+<rect x="40" y="820" width="1840" height="330" rx="14" fill="#101B2E" stroke="#1E2D46" stroke-width="2"/>
+<text x="68" y="864" font-size="22" fill="#E2E8F0" font-weight="600">渠道 / 广告计划明细表（排序、行内 Sparkline、点击下钻抽屉）</text>
+<text x="72" y="906" font-size="17" fill="#64748B" font-weight="600">计划名称</text>
+<text x="297" y="906" font-size="17" fill="#64748B" font-weight="600">渠道</text>
+<text x="522" y="906" font-size="17" fill="#64748B" font-weight="600">消耗</text>
+<text x="747" y="906" font-size="17" fill="#64748B" font-weight="600">归因收入</text>
+<text x="972" y="906" font-size="17" fill="#64748B" font-weight="600">ROAS</text>
+<text x="1197" y="906" font-size="17" fill="#64748B" font-weight="600">CPA</text>
+<text x="1422" y="906" font-size="17" fill="#64748B" font-weight="600">曝光→点击率</text>
+<text x="1647" y="906" font-size="17" fill="#64748B" font-weight="600">转化趋势</text>
+<rect x="64" y="926" width="1792" height="40" rx="8" fill="#132036" opacity="0.9"/>
+<text x="72" y="952" font-size="17" fill="#F8FAFC" font-weight="400">双12直播间引流-通投</text>
+<text x="297" y="952" font-size="17" fill="#E2E8F0" font-weight="400">巨量引擎</text>
+<text x="522" y="952" font-size="17" fill="#E2E8F0" font-weight="400">¥228,400</text>
+<text x="747" y="952" font-size="17" fill="#E2E8F0" font-weight="400">¥612,800</text>
+<text x="972" y="952" font-size="17" fill="#E2E8F0" font-weight="400">2.68</text>
+<text x="1197" y="952" font-size="17" fill="#E2E8F0" font-weight="400">¥138</text>
+<text x="1422" y="952" font-size="17" fill="#E2E8F0" font-weight="400">3.42%</text>
+<text x="1647" y="952" font-size="17" fill="#E2E8F0" font-weight="400">↗ 上升</text>
+<rect x="64" y="974" width="1792" height="40" rx="8" fill="#132036" opacity="0.5"/>
+<text x="72" y="1000" font-size="17" fill="#F8FAFC" font-weight="400">双12直播间引流-通投</text>
+<text x="297" y="1000" font-size="17" fill="#E2E8F0" font-weight="400">巨量引擎</text>
+<text x="522" y="1000" font-size="17" fill="#E2E8F0" font-weight="400">¥228,400</text>
+<text x="747" y="1000" font-size="17" fill="#E2E8F0" font-weight="400">¥612,800</text>
+<text x="972" y="1000" font-size="17" fill="#E2E8F0" font-weight="400">2.68</text>
+<text x="1197" y="1000" font-size="17" fill="#E2E8F0" font-weight="400">¥138</text>
+<text x="1422" y="1000" font-size="17" fill="#E2E8F0" font-weight="400">3.42%</text>
+<text x="1647" y="1000" font-size="17" fill="#E2E8F0" font-weight="400">↗ 上升</text>
+<rect x="64" y="1022" width="1792" height="40" rx="8" fill="#132036" opacity="0.9"/>
+<text x="72" y="1048" font-size="17" fill="#F8FAFC" font-weight="400">双12直播间引流-通投</text>
+<text x="297" y="1048" font-size="17" fill="#E2E8F0" font-weight="400">巨量引擎</text>
+<text x="522" y="1048" font-size="17" fill="#E2E8F0" font-weight="400">¥228,400</text>
+<text x="747" y="1048" font-size="17" fill="#E2E8F0" font-weight="400">¥612,800</text>
+<text x="972" y="1048" font-size="17" fill="#E2E8F0" font-weight="400">2.68</text>
+<text x="1197" y="1048" font-size="17" fill="#E2E8F0" font-weight="400">¥138</text>
+<text x="1422" y="1048" font-size="17" fill="#E2E8F0" font-weight="400">3.42%</text>
+<text x="1647" y="1048" font-size="17" fill="#E2E8F0" font-weight="400">↗ 上升</text>
+<rect x="64" y="1070" width="1792" height="40" rx="8" fill="#132036" opacity="0.5"/>
+<text x="72" y="1096" font-size="17" fill="#F8FAFC" font-weight="400">双12直播间引流-通投</text>
+<text x="297" y="1096" font-size="17" fill="#E2E8F0" font-weight="400">巨量引擎</text>
+<text x="522" y="1096" font-size="17" fill="#E2E8F0" font-weight="400">¥228,400</text>
+<text x="747" y="1096" font-size="17" fill="#E2E8F0" font-weight="400">¥612,800</text>
+<text x="972" y="1096" font-size="17" fill="#E2E8F0" font-weight="400">2.68</text>
+<text x="1197" y="1096" font-size="17" fill="#E2E8F0" font-weight="400">¥138</text>
+<text x="1422" y="1096" font-size="17" fill="#E2E8F0" font-weight="400">3.42%</text>
+<text x="1647" y="1096" font-size="17" fill="#E2E8F0" font-weight="400">↗ 上升</text>
+</svg>

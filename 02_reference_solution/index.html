@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrismBid 棱镜投放 · 全域归因决策中枢</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 顶部品牌与一级导航 -->
+    <header class="topbar">
+      <div class="brand" id="brand-area">
+        <svg id="brand-logo" width="42" height="42" viewBox="0 0 48 48" aria-label="PrismBid Logo">
+          <defs>
+            <linearGradient id="prismGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#22D3EE" />
+              <stop offset="55%" stop-color="#A78BFA" />
+              <stop offset="100%" stop-color="#FB7185" />
+            </linearGradient>
+          </defs>
+          <polygon points="24,5 7,37 41,37" fill="rgba(34,211,238,0.08)" stroke="url(#prismGrad)" stroke-width="2.4" stroke-linejoin="round" />
+          <line x1="0" y1="24" x2="19" y2="22" stroke="#22D3EE" stroke-width="2" />
+          <line x1="26" y1="22" x2="46" y2="14" stroke="#22D3EE" stroke-width="2.2" />
+          <line x1="26" y1="24" x2="47" y2="24" stroke="#A78BFA" stroke-width="2.2" />
+          <line x1="26" y1="26" x2="46" y2="34" stroke="#FB7185" stroke-width="2.2" />
+        </svg>
+        <div class="brand-text">
+          <div class="brand-title">PrismBid <span>棱镜投放</span></div>
+          <div class="brand-sub">全域归因决策中枢 · 把每一笔预算，折射到真实的增长点</div>
+        </div>
+      </div>
+      <nav class="nav-tabs" aria-label="主导航">
+        <button class="nav-tab active" data-tab="overview" data-testid="tab-overview">总览驾驶舱</button>
+        <button class="nav-tab" data-tab="attribution" data-testid="tab-attribution">多触点归因</button>
+        <button class="nav-tab" data-tab="budget" data-testid="tab-budget">预算调度沙盘</button>
+        <button class="nav-tab" data-tab="creative" data-testid="tab-creative">素材疲劳雷达</button>
+      </nav>
+      <div class="topbar-right">
+        <span class="live-dot"></span>
+        <span class="window-label">数据周期 2026.11.17 – 12.16</span>
+      </div>
+    </header>
+
+    <!-- 全局筛选栏 -->
+    <section class="filter-bar" id="global-filters" aria-label="全局筛选">
+      <div class="filter-group date-group">
+        <div class="preset-btns">
+          <button class="date-preset" data-days="7" data-testid="preset-7">近7天</button>
+          <button class="date-preset" data-days="14" data-testid="preset-14">近14天</button>
+          <button class="date-preset active" data-days="30" data-testid="preset-30">近30天</button>
+        </div>
+        <div class="custom-dates">
+          <input type="date" id="date-start" data-testid="date-start" value="2026-11-17" min="2026-11-17" max="2026-12-16" aria-label="开始日期" />
+          <span class="date-sep">至</span>
+          <input type="date" id="date-end" data-testid="date-end" value="2026-12-16" min="2026-11-17" max="2026-12-16" aria-label="结束日期" />
+        </div>
+      </div>
+      <div class="filter-group channel-group" id="channel-chips" aria-label="渠道筛选">
+        <!-- JS 渲染 6 个渠道 Chip -->
+      </div>
+      <div class="filter-group right-controls">
+        <div class="search-wrap">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="text" id="search-input" data-testid="search-input" placeholder="搜索计划名称 / 渠道…" />
+        </div>
+        <div class="model-select-wrap">
+          <label for="model-select">归因模型</label>
+          <select id="model-select" data-testid="model-select">
+            <option value="last_click">末次触点 (Last-Click)</option>
+            <option value="first_click">首次触点 (First-Click)</option>
+            <option value="linear">线性均分 (Linear)</option>
+            <option value="time_decay">时间衰减 (Time-Decay)</option>
+            <option value="position_based">U型位置 (Position)</option>
+          </select>
+        </div>
+        <button id="reset-filters" data-testid="reset-filters" class="btn-ghost" title="重置所有筛选条件">↺ 重置筛选</button>
+      </div>
+    </section>
+
+    <main class="main-content">
+      <!-- 视图 1：总览驾驶舱 -->
+      <section class="view active" id="view-overview" data-testid="view-overview">
+        <div class="kpi-grid" id="kpi-grid">
+          <div class="kpi-card" id="kpi-spend" data-testid="kpi-spend">
+            <div class="kpi-head"><span>总广告消耗</span><span class="kpi-tag">Spend</span></div>
+            <div class="kpi-value" data-value="0">¥0</div>
+            <div class="kpi-foot"><span class="kpi-delta up">+0.0%</span><span class="kpi-muted">较上期基线</span></div>
+            <div class="kpi-spark" id="spark-spend"></div>
+          </div>
+          <div class="kpi-card" id="kpi-revenue" data-testid="kpi-revenue">
+            <div class="kpi-head"><span>归因收入</span><span class="kpi-tag violet">模型归因</span></div>
+            <div class="kpi-value" data-value="0">¥0</div>
+            <div class="kpi-foot"><span class="kpi-sub-model">末次触点模型</span><span class="kpi-muted">去重分摊</span></div>
+            <div class="kpi-spark" id="spark-revenue"></div>
+          </div>
+          <div class="kpi-card" id="kpi-roas" data-testid="kpi-roas">
+            <div class="kpi-head"><span>归因 ROAS</span><span class="kpi-tag green">ROI 效率</span></div>
+            <div class="kpi-value" data-value="0">0.00</div>
+            <div class="kpi-foot"><span class="kpi-platform">平台自报 --</span><span class="kpi-warn" id="kpi-inflation">溢价 --</span></div>
+            <div class="kpi-spark" id="spark-roas"></div>
+          </div>
+          <div class="kpi-card" id="kpi-cpa" data-testid="kpi-cpa">
+            <div class="kpi-head"><span>有效去重转化 · CPA</span><span class="kpi-tag rose">Conversions</span></div>
+            <div class="kpi-value" data-value="0">0</div>
+            <div class="kpi-foot"><span class="kpi-cpa-val">CPA ¥0</span><span class="kpi-muted" id="kpi-ctr">CTR --</span></div>
+            <div class="kpi-spark" id="spark-conv"></div>
+          </div>
+        </div>
+
+        <div class="grid-row chart-row">
+          <div class="panel trend-panel" id="trend-card">
+            <div class="panel-header">
+              <div>
+                <h3>消耗与归因表现趋势</h3>
+                <p class="panel-desc">柱线双轴联动 · 鼠标悬停查看十字准星与日度明细</p>
+              </div>
+              <div class="chart-controls">
+                <div class="seg-group" id="metric-toggle">
+                  <button class="metric-btn active" data-metric="spend_revenue" data-testid="metric-spend">消耗 + 收入</button>
+                  <button class="metric-btn" data-metric="roas" data-testid="metric-roas">消耗 + ROAS</button>
+                </div>
+                <div class="seg-group" id="gran-toggle">
+                  <button class="gran-btn active" data-gran="day" data-testid="gran-day">按天</button>
+                  <button class="gran-btn" data-gran="week" data-testid="gran-week">按周</button>
+                </div>
+              </div>
+            </div>
+            <div class="chart-legend">
+              <span><i class="dot bar-dot"></i>广告消耗 (左轴)</span>
+              <span id="legend-line"><i class="dot line-dot"></i>归因收入 (右轴)</span>
+            </div>
+            <div class="trend-wrap">
+              <svg id="trend-svg" viewBox="0 0 940 290" preserveAspectRatio="none"></svg>
+              <div id="chart-tooltip" class="chart-tooltip" hidden></div>
+            </div>
+          </div>
+
+          <div class="panel donut-panel" id="donut-card">
+            <div class="panel-header">
+              <div>
+                <h3>渠道归因收入份额</h3>
+                <p class="panel-desc">点击扇区或图例联动筛选渠道</p>
+              </div>
+            </div>
+            <div class="donut-body">
+              <div class="donut-svg-wrap">
+                <svg id="donut-svg" viewBox="0 0 240 240"></svg>
+                <div class="donut-center">
+                  <div class="donut-center-label" id="donut-center-label">归因总收入</div>
+                  <div class="donut-center-value" id="donut-center-value">¥0</div>
+                </div>
+              </div>
+              <div class="donut-legend" id="donut-legend"></div>
+            </div>
+            <div class="donut-note" id="donut-note">收入占比 vs 消耗占比 · 差值越大代表渠道效率偏离均值越明显</div>
+          </div>
+        </div>
+
+        <div class="panel table-panel" id="table-card">
+          <div class="panel-header">
+            <div>
+              <h3>广告计划明细表</h3>
+              <p class="panel-desc">点击表头排序 · 点击任意行下钻查看计划详情与趋势</p>
+            </div>
+            <span class="table-count" id="table-count">共 12 个计划</span>
+          </div>
+          <div class="table-scroll">
+            <table id="campaign-table">
+              <thead>
+                <tr>
+                  <th class="sortable" data-sort="name" data-testid="th-name">计划名称 <span class="sort-arrow"></span></th>
+                  <th>渠道</th>
+                  <th class="sortable num" data-sort="spend" data-testid="th-spend">消耗 <span class="sort-arrow">↓</span></th>
+                  <th class="sortable num" data-sort="revenue" data-testid="th-revenue">归因收入 <span class="sort-arrow"></span></th>
+                  <th class="sortable num" data-sort="roas" data-testid="th-roas">ROAS <span class="sort-arrow"></span></th>
+                  <th class="sortable num" data-sort="cpa" data-testid="th-cpa">CPA <span class="sort-arrow"></span></th>
+                  <th class="sortable num" data-sort="ctr" data-testid="th-ctr">点击率 CTR <span class="sort-arrow"></span></th>
+                  <th>消耗趋势</th>
+                </tr>
+              </thead>
+              <tbody id="campaign-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 视图 2：多触点归因 -->
+      <section class="view" id="view-attribution" data-testid="view-attribution" hidden>
+        <div class="attr-layout">
+          <div class="panel model-lab-panel">
+            <div class="panel-header">
+              <div>
+                <h3>归因模型实验室</h3>
+                <p class="panel-desc">切换规则实时重算 3000 条多触点订单旅程的收入分摊</p>
+              </div>
+            </div>
+            <div class="model-cards" id="model-cards">
+              <button class="model-card active" data-model="last_click" data-testid="model-last_click">
+                <div class="mc-title">末次触点</div><div class="mc-en">Last Click</div><div class="mc-desc">100% 归功于转化前最后一个触点</div>
+              </button>
+              <button class="model-card" data-model="first_click" data-testid="model-first_click">
+                <div class="mc-title">首次触点</div><div class="mc-en">First Click</div><div class="mc-desc">100% 归功于用户旅程第一个触点</div>
+              </button>
+              <button class="model-card" data-model="linear" data-testid="model-linear">
+                <div class="mc-title">线性均分</div><div class="mc-en">Linear</div><div class="mc-desc">所有触点平均分配转化价值</div>
+              </button>
+              <button class="model-card" data-model="time_decay" data-testid="model-time_decay">
+                <div class="mc-title">时间衰减</div><div class="mc-en">Time Decay</div><div class="mc-desc">越接近转化的触点权重越高</div>
+              </button>
+              <button class="model-card" data-model="position_based" data-testid="model-position_based">
+                <div class="mc-title">U 型位置</div><div class="mc-en">Position-Based</div><div class="mc-desc">首末触点重点加权，中段均分</div>
+              </button>
+            </div>
+            <div class="model-params">
+              <div class="param-box" id="time-decay-panel">
+                <div class="param-head"><label for="halflife-slider">时间衰减半衰期</label><span class="param-val" id="halflife-val">72h</span></div>
+                <input type="range" id="halflife-slider" min="24" max="168" step="6" value="72" />
+                <div class="range-scale"><span>24h (强衰减)</span><span>168h (弱衰减)</span></div>
+              </div>
+              <div class="param-box" id="position-panel">
+                <div class="param-row">
+                  <div class="param-half">
+                    <div class="param-head"><label for="pos-first-slider">首触点权重</label><span class="param-val" id="pos-first-val">40%</span></div>
+                    <input type="range" id="pos-first-slider" min="10" max="60" step="5" value="40" />
+                  </div>
+                  <div class="param-half">
+                    <div class="param-head"><label for="pos-last-slider">末触点权重</label><span class="param-val" id="pos-last-val">40%</span></div>
+                    <input type="range" id="pos-last-slider" min="10" max="60" step="5" value="40" />
+                  </div>
+                </div>
+                <div class="range-scale"><span>中间触点均分剩余 <b id="pos-mid-val">20%</b></span><span>首尾之和 ≤ 90%</span></div>
+              </div>
+              <label class="switch-row" for="include-views-toggle">
+                <input type="checkbox" id="include-views-toggle" checked />
+                <span>计入曝光触点 (View-through 归因)</span>
+              </label>
+            </div>
+            <div class="formula-box" id="model-formula"></div>
+          </div>
+
+          <div class="attr-right">
+            <div class="attr-kpis">
+              <div class="mini-stat"><span>归因分摊总收入</span><b id="attr-total-revenue">¥0</b></div>
+              <div class="mini-stat"><span>参与分摊去重订单</span><b id="attr-valid-orders">0</b></div>
+              <div class="mini-stat warn-stat"><span>平台自报重复溢价率</span><b id="inflation-badge" class="inflation-badge">0%</b></div>
+              <div class="mini-stat"><span>平均触点深度</span><b id="attr-avg-touches">0</b></div>
+            </div>
+            <div class="panel">
+              <div class="panel-header">
+                <div><h3>各渠道归因收入 vs 平台自报收入</h3><p class="panel-desc">平台自报包含跨媒体重复计算，差额即为归因泡沫</p></div>
+              </div>
+              <div id="attr-bars"></div>
+            </div>
+            <div class="grid-2-mini">
+              <div class="panel">
+                <div class="panel-header"><h3>转化路径触点数量分布</h3></div>
+                <div id="path-dist"></div>
+              </div>
+              <div class="panel">
+                <div class="panel-header"><h3>高频转化路径 Top 6</h3></div>
+                <div id="top-paths"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 视图 3：预算调度沙盘 -->
+      <section class="view" id="view-budget" data-testid="view-budget" hidden>
+        <div class="budget-top">
+          <div class="panel budget-summary-panel">
+            <div class="bs-item"><span>基准月预算合计</span><b id="budget-base-total">¥0</b></div>
+            <div class="bs-item highlight"><span>调整后预算合计</span><b id="budget-new-total">¥0</b><em id="budget-delta-pct">0%</em></div>
+            <div class="bs-item"><span>预测总收入 R(x)</span><b id="budget-pred-revenue">¥0</b></div>
+            <div class="bs-item"><span>预测整体 ROAS</span><b id="budget-pred-roas">0.00</b></div>
+            <div class="bs-item gain"><span>较基准收入增量 ΔR</span><b id="budget-delta-rev">+¥0</b></div>
+          </div>
+          <div class="panel budget-actions-panel">
+            <div class="lock-row">
+              <label class="switch-row" for="budget-lock-toggle">
+                <input type="checkbox" id="budget-lock-toggle" checked />
+                <span>锁定总预算（此增彼减，总额守恒）</span>
+              </label>
+              <span id="budget-lock-status" class="lock-badge">总预算守恒中</span>
+            </div>
+            <div class="budget-btn-row">
+              <button id="budget-optimize" class="btn-primary" data-testid="budget-optimize">✦ 一键优化配比</button>
+              <button id="budget-reset" class="btn-ghost" data-testid="budget-reset">恢复基准预算</button>
+              <button id="budget-export-csv" class="btn-outline" data-testid="budget-export-csv">⬇ 导出调度方案 CSV</button>
+            </div>
+            <div class="budget-warning" id="budget-warning" hidden></div>
+          </div>
+        </div>
+        <div class="budget-main">
+          <div class="panel sliders-panel">
+            <div class="panel-header"><h3>渠道月度预算调节（相对基准 -50% ~ +50%）</h3></div>
+            <div id="budget-sliders"></div>
+          </div>
+          <div class="panel curve-panel">
+            <div class="panel-header">
+              <div><h3>预算边际响应曲线 R(x) = R₀ · (x / x₀)ᵇ</h3><p class="panel-desc">空心点 = 基准预算位置 · 实心大点 = 当前沙盘调整位置</p></div>
+            </div>
+            <div class="curve-legend" id="curve-legend"></div>
+            <svg id="budget-curve-svg" viewBox="0 0 760 400"></svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- 视图 4：素材疲劳雷达 -->
+      <section class="view" id="view-creative" data-testid="view-creative" hidden>
+        <div class="creative-topbar">
+          <div class="creative-stats">
+            <div class="stat-pill healthy">健康素材 <b id="cnt-healthy">6</b></div>
+            <div class="stat-pill warning">预警素材 <b id="cnt-warning">6</b></div>
+            <div class="stat-pill fatigued">已疲劳素材 <b id="cnt-fatigued">6</b></div>
+          </div>
+          <div class="creative-filters" id="creative-filters">
+            <button class="creative-filter active" data-filter="all" data-testid="cf-all">全部素材</button>
+            <button class="creative-filter" data-filter="healthy" data-testid="cf-healthy">仅健康</button>
+            <button class="creative-filter" data-filter="warning" data-testid="cf-warning">仅预警</button>
+            <button class="creative-filter" data-filter="fatigued" data-testid="cf-fatigued">仅已疲劳</button>
+          </div>
+        </div>
+        <div class="creative-layout">
+          <div class="panel bubble-panel">
+            <div class="panel-header">
+              <div><h3>四象限疲劳散点：曝光频次 × CTR 衰减率</h3><p class="panel-desc">气泡面积 ∝ √14天总消耗 · 虚线阈值：频次 4.5 / CTR 衰减 -30%</p></div>
+            </div>
+            <div class="bubble-legend">
+              <span><i class="dot" style="background:#34D399"></i>健康</span>
+              <span><i class="dot" style="background:#FBBF24"></i>预警</span>
+              <span><i class="dot" style="background:#FB7185"></i>已疲劳</span>
+            </div>
+            <svg id="bubble-svg" viewBox="0 0 720 430"></svg>
+          </div>
+          <div class="creative-cards-panel" id="creative-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>PrismBid 棱镜投放 · B1 Visual Coding 原创参考成品</span>
+      <span>数据为固定种子合成演示数据 · 归因与预算模型本地实时计算</span>
+    </footer>
+  </div>
+
+  <!-- 计划下钻抽屉 -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="drawer" id="campaign-drawer" aria-label="广告计划详情抽屉">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-kicker" id="drawer-kicker">广告计划详情</div>
+        <h3 id="drawer-title">计划名称</h3>
+      </div>
+      <button id="drawer-close" class="close-btn" data-testid="drawer-close" aria-label="关闭抽屉">✕</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <!-- 素材详情弹窗 -->
+  <div class="modal-backdrop" id="creative-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="素材疲劳诊断详情">
+      <div class="modal-head">
+        <div>
+          <div class="drawer-kicker" id="modal-subtitle">素材诊断详情</div>
+          <h3 id="modal-title">素材标题</h3>
+        </div>
+        <button id="modal-close" class="close-btn" data-testid="modal-close" aria-label="关闭弹窗">✕</button>
+      </div>
+      <div class="modal-grid">
+        <div class="modal-left">
+          <div id="modal-poster" class="modal-poster"></div>
+          <div class="advice-box" id="modal-advice"></div>
+        </div>
+        <div class="modal-right">
+          <h4>近 14 天 CTR 与曝光频次双轴走势</h4>
+          <svg id="modal-chart-svg" viewBox="0 0 640 300"></svg>
+          <div class="modal-metrics" id="modal-metrics"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/attribution.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
